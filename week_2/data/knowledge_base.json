@@ -1,0 +1,23 @@
+{
+  "technical_support": {
+    "api_payload_limits": "Standard REST endpoints accept payloads up to 10MB, but synchronous completions on '/v1/chat/completions' have a strict 60-second gateway timeout. For payloads >2MB or batch workloads, developers must use the asynchronous batch endpoint '/v1/batches' or enable streaming via 'stream=True'.",
+    "status_code_504": "504 Gateway Timeout indicates backend worker starvation or payload buffer overflow. Recommended mitigation: split batch payloads into chunks <1MB or switch to streaming mode.",
+    "sla_enterprise": "Enterprise tier includes 99.99% uptime guarantee with <15 minute response time for Critical severity."
+  },
+  "billing_policy": {
+    "duplicate_charges": "System duplicate charges are identified automatically within 24 hours. When verified, full refunds are issued back to the original payment method within 3-5 business days. An official refund receipt is sent to the account billing contact.",
+    "dispute_handling": "Customers requesting refunds for duplicate renewals under 30 days are entitled to instant no-fee reversals."
+  },
+  "security_and_compliance": {
+    "air_gapped_deployment": "Available exclusively on Enterprise Dedicated plan. Supported via Helm charts on OpenShift, Rancher, and EKS/GKE on-premise. No outbound telemetries required.",
+    "encryption_standards": "All data in transit is encrypted using TLS 1.3. Data at rest is encrypted with AES-256 by default. Customer-Managed Encryption Keys (CMEK) via AWS KMS, GCP KMS, and Azure Key Vault are fully supported.",
+    "certifications": "SOC 2 Type II, ISO 27001, HIPAA compliant, GDPR verified."
+  },
+  "account_security": {
+    "mfa_recovery": "For security reasons, MFA resets cannot be completed over standard chat. The account owner must submit identity verification via the Emergency Verification Portal using an authorized corporate email and backup security passphrase. Once submitted, Tier-3 Security Team processes emergency bypass within 15 minutes."
+  },
+  "general_onboarding": {
+    "sdk_documentation": "Official SDK available on PyPI: 'pip install agentic-platform-sdk'. Quickstart documentation and code examples are accessible at https://docs.agentic-platform.io/quickstart.",
+    "api_key_security": "Always inject API keys via environment variables (e.g. '.env' loaded by python-dotenv or Docker secrets). Never hardcode keys in source control."
+  }
+}

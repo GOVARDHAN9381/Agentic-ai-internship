@@ -1,6 +1,6 @@
 import pytest
-from src.agents import create_research_agent, create_writer_agent, create_reviewer_agent
-from src.tasks import create_research_task, create_writing_task, create_review_task
+from week_1.src.agents import create_research_agent, create_writer_agent, create_reviewer_agent
+from week_1.src.tasks import create_research_task, create_writing_task, create_review_task
 
 def test_tasks_creation_and_dependencies():
     topic = "Autonomous Multi-Agent Architecture"

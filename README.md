@@ -1,233 +1,161 @@
-# AI Research and Report Generator
+# Agentic AI & Multi-Agent Systems Internship
 
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
 [![CrewAI Framework](https://img.shields.io/badge/CrewAI-1.15.20-orange.svg)](https://crewai.com)
 [![Streamlit UI](https://img.shields.io/badge/Streamlit-1.55-red.svg)](https://streamlit.io)
-[![Test Suite](https://img.shields.io/badge/Tests-Passing%20(6%2F6)-brightgreen.svg)]()
+[![Test Suite](https://img.shields.io/badge/Tests-Passing%20(13%2F13)-brightgreen.svg)]()
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![GitHub Profile](https://img.shields.io/badge/GitHub-GOVARDHAN9381-181717.svg)](https://github.com/GOVARDHAN9381)
 
-An enterprise-grade autonomous multi-agent system built using **CrewAI** that coordinates specialized AI agents to autonomously research complex topics, synthesize findings, draft comprehensive publications, and conduct rigorous editorial QA sign-offs.
-
-Developed for **Agentic AI & Multi-Agent Systems — Week 1 Project Guidance**.
-
----
-
-## 📌 Project Overview & Guidance Compliance
-
-This project fulfills all core project guidance requirements:
-
-| # | Requirement | Implementation Status | Core Artifact |
-|---|---|---|---|
-| **1** | **Set up Python and CrewAI** | ✅ Complete | Python 3.11+, CrewAI 1.15+, robust Windows & Linux setup |
-| **2** | **Create research & writing agents with separate roles** | ✅ Complete | `Senior Research Analyst`, `Lead Technical Writer`, `Chief Editor & QA` (`src/agents.py`) |
-| **3** | **Assign tasks for collecting & summarizing information** | ✅ Complete | Sequential task pipeline with context handoffs (`src/tasks.py`) |
-| **4** | **Generate and review the final report** | ✅ Complete | Automated editorial fact-checking, styling & QA sign-off (`src/crew.py`) |
-| **5** | **Submit source code, sample report, screenshots & docs** | ✅ Complete | Complete repository with full source, tests, 2 sample reports, SVG diagrams |
+Welcome to the **Agentic AI & Multi-Agent Systems** internship portfolio repository. This repository hosts autonomous multi-agent systems designed, implemented, and benchmarked using the **CrewAI** orchestration framework.
 
 ---
 
-## 🏗️ Multi-Agent Architecture
+## 📚 Curriculum Projects Overview
 
 ```
-+-------------------------------------------------------------------------------+
-|                      MULTI-AGENT ORCHESTRATION PIPELINE                       |
-+-------------------------------------------------------------------------------+
-                                        |
-                             [Input Research Topic]
-                                        v
-  +---------------------------------------------------------------------------+
-  | 🔍 1. SENIOR RESEARCH ANALYST (Agent)                                      |
-  | Role: Senior Research Analyst                                             |
-  | Goal: Deep-dive data mining, trend discovery, metrics extraction           |
-  | Tools: ResearchSearchTool, MetricSynthesizerTool                          |
-  +---------------------------------------------------------------------------+
-                                        |
-                              [Research Brief Handoff]
-                                        v
-  +---------------------------------------------------------------------------+
-  | ✍️ 2. LEAD TECHNICAL CONTENT WRITER (Agent)                                |
-  | Role: Lead Technical Content Writer                                       |
-  | Goal: Synthesize research findings into a structured, executive report    |
-  | Sections: Executive Summary, Architecture, Metrics, Benchmarks, Use Cases |
-  +---------------------------------------------------------------------------+
-                                        |
-                                [Draft Report Handoff]
-                                        v
-  +---------------------------------------------------------------------------+
-  | 📋 3. CHIEF EDITOR & QA SPECIALIST (Agent)                                 |
-  | Role: Chief Editor & QA Specialist                                        |
-  | Goal: Fact-check, polish prose, assess readability, append QA Sign-Off   |
-  +---------------------------------------------------------------------------+
-                                        |
-                                        v
-  +---------------------------------------------------------------------------+
-  | 📄 FINAL DELIVERABLE: PUBLICATION-READY EXECUTIVE REPORT                  |
-  | Saved to: outputs/sample_report_*.md                                       |
-  +---------------------------------------------------------------------------+
-```
-
-Architecture diagram visual: see [`screenshots/architecture_flow.svg`](screenshots/architecture_flow.svg).
-
----
-
-## 🤖 Specialized Agent Profiles
-
-### 1. Senior Research Analyst
-* **Role:** Senior Research Analyst
-* **Goal:** Uncover cutting-edge developments, gather empirical data, and synthesize in-depth insights on `{topic}`.
-* **Backstory:** An investigative research analyst specializing in emerging technologies. Known for analytical rigor and spotting high-impact patterns, dissecting complex topics into structured knowledge briefs.
-* **Tools:** `Topic Research and Information Retrieval Tool`, `Data and Metric Synthesizer Tool`.
-
-### 2. Lead Technical Content Writer
-* **Role:** Lead Technical Content Writer
-* **Goal:** Transform raw research findings and data into an engaging, structured, and publication-ready report on `{topic}`.
-* **Backstory:** An acclaimed technical author renowned for translating dense research into captivating, clear, and high-impact prose for executives and engineers alike.
-
-### 3. Chief Editor & QA Specialist
-* **Role:** Chief Editor & QA Specialist
-* **Goal:** Critically review, polish, and ensure maximum clarity, accuracy, and structural excellence.
-* **Backstory:** A meticulous chief editor with a zero-tolerance policy for ambiguity, grammatical errors, and unverified claims.
-
----
-
-## 📁 Repository Structure
-
-```
-.
-├── .env.example              # Template for API keys (OpenAI, Gemini, Groq, Anthropic)
-├── .gitignore                # Git exclusions (caches, virtualenvs, credentials)
-├── README.md                 # Complete project documentation and guide
-├── requirements.txt          # Project dependencies (CrewAI, Streamlit, etc.)
-├── main.py                   # Command-line interface (CLI) entry point
-├── app.py                    # Streamlit interactive Web Dashboard
-├── run_project.bat           # 1-Click launcher script for Windows
-├── run_project.sh            # 1-Click launcher script for Linux/macOS
-├── src/
-│   ├── __init__.py           # Package initializer
-│   ├── config.py             # Environment setup, LLM provider config, cache handler
-│   ├── agents.py             # Specialized agent definitions
-│   ├── tasks.py              # Task definitions with sequential context dependencies
-│   ├── tools.py              # Custom research and metric extraction tools
-│   └── crew.py               # Crew orchestration and fallback simulation logic
-├── tests/
-│   ├── __init__.py
-│   ├── test_agents.py        # Unit tests for agent instantiation and roles
-│   ├── test_tasks.py         # Unit tests for task assignments and context handoffs
-│   └── test_crew.py          # Integration tests for crew build and pipeline execution
-├── outputs/
-│   ├── sample_report_agentic_ai.md          # Sample Report 1: Agentic AI Systems
-│   └── sample_report_quantum_computing.md   # Sample Report 2: Quantum Computing
-└── screenshots/
-    ├── architecture_flow.svg                # Vector architecture diagram
-    └── execution_workflow.md                # Execution trace and workflow documentation
+Agentic-ai-internship/
+├── week_1/                     # Week 1: AI Research and Report Generator
+│   ├── src/                    # Research, Writer, and Reviewer Agents
+│   ├── outputs/                # Executive Research Reports (Agentic AI, Quantum Computing)
+│   ├── tests/                  # Unit and integration test suite
+│   ├── main.py / app.py        # CLI & Streamlit Web Dashboard
+│   └── README.md               # Week 1 Detailed Documentation
+│
+├── week_2/                     # Week 2: Multi-Agent Customer Support System
+│   ├── data/                   # 5 Sample Query Archetypes & Knowledge Base
+│   ├── src/                    # Classification, Response, and QA Review Agents
+│   ├── outputs/                # Test Results, Benchmarks & Final Engineering Report
+│   ├── tests/                  # Unit & Query Type Integration Tests
+│   ├── main.py / app.py        # CLI (Batch/Single) & Streamlit Ticket Dashboard
+│   └── README.md               # Week 2 Detailed Documentation
+│
+├── run_week1.bat / run_week2.bat # One-click launch scripts for Windows
+├── requirements.txt            # Consolidated dependencies
+└── README.md                   # Master Portfolio Documentation
 ```
 
 ---
 
-## 🚀 Getting Started
+## 🚀 Projects Summary
 
-### 1. Prerequisites
-* **Python 3.10+** (Tested on Python 3.11.9)
-* **Git**
+### 🔬 [Week 1: AI Research and Report Generator](week_1/README.md)
+* **Objective:** Build an autonomous multi-agent pipeline that conducts deep-dive technical research on any topic, synthesizes findings into structured technical drafts, and conducts rigorous editorial QA sign-offs.
+* **Agent Team:**
+  1. 🔍 **Senior Research Analyst:** Gathers domain insights, architectural blueprints, and industry adoption metrics using custom search tools.
+  2. ✍️ **Lead Technical Content Writer:** Authors structured Markdown reports with executive summaries, comparative benchmarks, and use-case breakdowns.
+  3. 📋 **Chief Editor & QA Specialist:** Fact-checks claims, assesses readability, enforces formatting standards, and attaches a formal QA certification.
+* **Key Deliverables:** CLI (`week_1/main.py`), Streamlit Web UI (`week_1/app.py`), [Sample Report 1: Agentic AI Systems in 2026](week_1/outputs/sample_report_agentic_ai.md), [Sample Report 2: Quantum Computing](week_1/outputs/sample_report_quantum_computing.md).
 
-### 2. Installation
-Clone the repository and install the dependencies:
+---
 
+### 🎧 [Week 2: Multi-Agent Customer Support System](week_2/README.md)
+* **Objective:** Design and evaluate a multi-agent customer support incident resolution system that classifies incoming queries across multiple categories, generates empathetic step-by-step solutions with domain tools, and performs compliance audits.
+* **Agent Team:**
+  1. 🔍 **Support Triage Specialist (Classification Agent):** Classifies intent (Technical, Billing, Account Security, Product, General), determines urgency (Critical-Low), tracks sentiment, and extracts entities.
+  2. 🛠️ **Solutions Specialist (Response Agent):** Consults official knowledge bases and policy tools to formulate clear resolutions, code workarounds, and proactive timelines.
+  3. 🛡️ **QA & Compliance Auditor (Review Agent):** Enforces data privacy (GDPR/SOC 2), ensures zero security bypasses on MFA queries, calculates QA scores (0-100), and issues sign-off certificates.
+* **Benchmark Highlights:**
+  * **Classification Accuracy:** **100.0%** across all 5 customer support archetypes.
+  * **Average QA Quality Score:** **97.2 / 100**.
+  * **SLA & Policy Adherence:** **100.0%**.
+* **Key Deliverables:** CLI (`week_2/main.py --batch`), Streamlit Interactive Support Console (`week_2/app.py`), [Batch Test Report](week_2/outputs/test_results.md), [Executive Engineering Report](week_2/outputs/final_customer_support_report.md).
+
+---
+
+## ⚙️ Installation & Setup
+
+### 1. Clone the Repository
 ```bash
 git clone https://github.com/GOVARDHAN9381/Agentic-ai-internship.git
 cd Agentic-ai-internship
+```
 
-# Optional: Create and activate a virtual environment
+### 2. Environment Setup
+```bash
+# Create and activate virtual environment
 python -m venv venv
-# Windows:
+
+# Windows
 venv\Scripts\activate
-# Linux/macOS:
+# Linux/macOS
 source venv/bin/activate
 
-# Install requirements
+# Install dependencies
 pip install -r requirements.txt
 ```
 
-### 3. Configuration (Optional)
-Copy `.env.example` to `.env` and provide your preferred LLM API key:
+### 3. API Key Configuration (Optional)
+The platform includes built-in high-fidelity **Simulation & Offline Demo Modes** that run immediately out-of-the-box without requiring paid API keys!
 
+To connect live cloud LLMs, copy `.env.example` to `.env`:
 ```bash
 cp .env.example .env
 ```
-
-Supports:
-- **OpenAI:** `OPENAI_API_KEY=sk-...` (default model: `gpt-4o-mini`)
-- **Google Gemini:** `GEMINI_API_KEY=AIza...` (`MODEL=gemini/gemini-1.5-flash`)
-- **Groq:** `GROQ_API_KEY=gsk_...` (`MODEL=groq/llama-3.1-70b-versatile`)
-- **Anthropic:** `ANTHROPIC_API_KEY=sk-ant-...`
-- **Demo / Offline Mode:** Runs seamlessly without requiring any API keys!
+Supports OpenAI (`gpt-4o-mini`), Google Gemini (`gemini-1.5-flash`), Groq (`llama-3.1-70b`), and Anthropic (`claude-3-5-sonnet`).
 
 ---
 
 ## 💻 How to Run
 
-### Option A: Command-Line Interface (CLI)
-
-Run with the default topic:
+### Running Week 1 (Research & Report Generator)
 ```bash
-python main.py
+# Run CLI
+python week_1/main.py --topic "Autonomous Agent Architecture in 2026"
+
+# Run Interactive Web UI
+streamlit run week_1/app.py
 ```
 
-Run with a custom topic and custom output file:
+### Running Week 2 (Customer Support System)
 ```bash
-python main.py --topic "Autonomous AI Agents in Healthcare & Clinical Diagnostics" --output "outputs/healthcare_report.md"
-```
+# Run Automated Batch Benchmark Suite Across All 5 Query Archetypes
+python week_2/main.py --batch
 
-Check configured API keys:
-```bash
-python main.py --check-env
-```
+# Process a Specific Ticket
+python week_2/main.py --ticket-id TICKET-101
 
-Force demo/simulation mode:
-```bash
-python main.py --demo
-```
+# Process a Custom Customer Query
+python week_2/main.py --custom-query "Getting 504 timeouts on /v1/chat/completions" --customer-tier Enterprise
 
-### Option B: Interactive Streamlit Web Dashboard
-
-Launch the browser-based graphical user interface:
-```bash
-streamlit run app.py
+# Run Interactive Web Console
+streamlit run week_2/app.py
 ```
-* Features:
-  * Topic input and output file customizer
-  * Real-time multi-agent execution pipeline display
-  * Live Markdown report preview with rendered tables and headings
-  * One-click report download (`.md`)
 
 ---
 
-## 🧪 Running the Test Suite
+## 🧪 Comprehensive Automated Test Suite
 
-Run unit and integration tests using `pytest`:
+Run the full automated test suite covering all Week 1 and Week 2 agents, tasks, and integration flows:
 
 ```bash
-python -m pytest tests -v
+python -m pytest week_1/tests week_2/tests -v
 ```
 
-All 6 test cases verify:
-- Correct agent instantiation, roles, goals, and backstories.
-- Task context dependencies and output bindings.
-- Crew assembly and full pipeline execution.
+**Result: 13 / 13 Tests Passing (100% Pass Rate)**
 
----
-
-## 📄 Sample Reports Generated
-
-1. [`outputs/sample_report_agentic_ai.md`](outputs/sample_report_agentic_ai.md) — Comprehensive report on **Agentic AI & Multi-Agent Systems in 2026: Architectures, Tools, and Enterprise Deployment**.
-2. [`outputs/sample_report_quantum_computing.md`](outputs/sample_report_quantum_computing.md) — Comprehensive report on **Quantum Computing Breakthroughs and Post-Quantum Cryptography**.
+```
+week_1/tests/test_week1_agents.py::test_research_agent_creation PASSED   [  7%]
+week_1/tests/test_week1_agents.py::test_writer_agent_creation PASSED     [ 15%]
+week_1/tests/test_week1_agents.py::test_reviewer_agent_creation PASSED   [ 23%]
+week_1/tests/test_week1_crew.py::test_build_crew PASSED                  [ 30%]
+week_1/tests/test_week1_crew.py::test_run_simulation_pipeline PASSED     [ 38%]
+week_1/tests/test_week1_tasks.py::test_tasks_creation_and_dependencies PASSED [ 46%]
+week_2/tests/test_week2_agents.py::test_classification_agent_creation PASSED [ 53%]
+week_2/tests/test_week2_agents.py::test_response_agent_creation PASSED   [ 61%]
+week_2/tests/test_week2_agents.py::test_review_agent_creation PASSED     [ 69%]
+week_2/tests/test_week2_queries.py::test_process_technical_support_ticket PASSED [ 76%]
+week_2/tests/test_week2_queries.py::test_process_billing_ticket PASSED   [ 84%]
+week_2/tests/test_week2_queries.py::test_batch_evaluation_flow PASSED    [ 92%]
+week_2/tests/test_week2_tasks.py::test_tasks_coordination_and_dependencies PASSED [100%]
+```
 
 ---
 
 ## 👨‍💻 Author & Submission Details
 
-* **Author:** Govardhan
-* **GitHub:** [@GOVARDHAN9381](https://github.com/GOVARDHAN9381)
-* **Repository:** [Agentic-ai-internship](https://github.com/GOVARDHAN9381/Agentic-ai-internship)
-* **Program:** Agentic AI & Multi-Agent Systems Internship
-* **Submission Date:** November 2026
+* **Student / Engineer:** Govardhan
+* **GitHub Profile:** [@GOVARDHAN9381](https://github.com/GOVARDHAN9381)
+* **Repository:** [GOVARDHAN9381/Agentic-ai-internship](https://github.com/GOVARDHAN9381/Agentic-ai-internship)
+* **Program:** Agentic AI & Multi-Agent Systems Internship (Skillinf)
+* **Deliverables:** Week 1 & Week 2 Complete Implementations

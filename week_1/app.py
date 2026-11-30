@@ -1,8 +1,21 @@
 import streamlit as st
 import time
+import sys
 from pathlib import Path
-from src.config import get_api_key_status, has_active_llm_key
-from src.crew import run_research_pipeline
+
+WEEK1_DIR = Path(__file__).resolve().parent
+ROOT_DIR = WEEK1_DIR.parent
+if str(ROOT_DIR) not in sys.path:
+    sys.path.insert(0, str(ROOT_DIR))
+if str(WEEK1_DIR) not in sys.path:
+    sys.path.insert(0, str(WEEK1_DIR))
+
+try:
+    from week_1.src.config import get_api_key_status, has_active_llm_key
+    from week_1.src.crew import run_research_pipeline
+except ImportError:
+    from src.config import get_api_key_status, has_active_llm_key
+    from src.crew import run_research_pipeline
 
 st.set_page_config(
     page_title="AI Research & Report Generator",

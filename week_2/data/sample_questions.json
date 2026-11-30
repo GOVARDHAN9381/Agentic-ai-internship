@@ -1,0 +1,57 @@
+[
+  {
+    "id": "TICKET-101",
+    "query_type": "Technical Support",
+    "customer_name": "Alex Chen (Lead DevOps, FinCorp)",
+    "customer_email": "alex.chen@fincorp.io",
+    "customer_tier": "Enterprise",
+    "query": "We are getting recurring 504 Gateway Timeout errors on your '/v1/chat/completions' API endpoint when sending batch payloads larger than 2MB. This is blocking our core production release scheduled for tonight. Is there a payload size limit or workaround for streaming batch calls?",
+    "expected_category": "Technical Support",
+    "expected_urgency": "Critical",
+    "expected_sentiment": "Frustrated / Urgent"
+  },
+  {
+    "id": "TICKET-102",
+    "query_type": "Billing & Refund",
+    "customer_name": "Sarah Jenkins (Product Manager, HealthTrack)",
+    "customer_email": "sarah.j@healthtrack.org",
+    "customer_tier": "Pro Annual",
+    "query": "I reviewed our company credit card statement and found two separate charges of $199 on November 15th for our Pro Annual subscription (Invoice #INV-88231 and #INV-88232). We only authorized one subscription renewal. Please investigate and refund the duplicate $199 charge immediately.",
+    "expected_category": "Billing & Refund",
+    "expected_urgency": "High",
+    "expected_sentiment": "Frustrated / Demanding"
+  },
+  {
+    "id": "TICKET-103",
+    "query_type": "Product & Security",
+    "customer_name": "Marcus Vance (Chief Information Security Officer)",
+    "customer_email": "m.vance@defenseguard.gov",
+    "customer_tier": "Prospect Enterprise",
+    "query": "Our enterprise security and compliance team is evaluating your platform for a federal contract. Does your multi-agent architecture support air-gapped on-premise Kubernetes deployment, and do you support Customer-Managed Encryption Keys (CMEK) via AWS KMS or Azure Key Vault for data at rest?",
+    "expected_category": "Product & Security",
+    "expected_urgency": "Medium",
+    "expected_sentiment": "Inquisitive / Formal"
+  },
+  {
+    "id": "TICKET-104",
+    "query_type": "Account Security",
+    "customer_name": "Elena Rostova (CTO, QuantumScale)",
+    "customer_email": "elena@quantumscale.tech",
+    "customer_tier": "Enterprise",
+    "query": "CRITICAL EMERGENCY: I lost access to my hardware 2FA key after our primary device was formatted. I am the primary billing and organization admin, and none of our engineers can access the deployment dashboard. How can we trigger emergency MFA recovery with our backup identity verification?",
+    "expected_category": "Account Security",
+    "expected_urgency": "Critical",
+    "expected_sentiment": "Anxious / Panicked"
+  },
+  {
+    "id": "TICKET-105",
+    "query_type": "General & Onboarding",
+    "customer_name": "Devin Wright (Junior Developer, CodeWave)",
+    "customer_email": "devin@codewave.dev",
+    "customer_tier": "Free / Starter",
+    "query": "Hi there! I just joined my company's workspace on your platform. Where can I find the official Python SDK documentation, and what is the recommended way to securely inject API keys in a local development environment?",
+    "expected_category": "General & Onboarding",
+    "expected_urgency": "Low",
+    "expected_sentiment": "Positive / Inquisitive"
+  }
+]

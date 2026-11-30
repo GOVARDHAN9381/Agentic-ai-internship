@@ -1,8 +1,21 @@
 import argparse
 import sys
 from pathlib import Path
-from src.config import get_api_key_status, has_active_llm_key
-from src.crew import run_research_pipeline
+
+# Add project root and week_1 to sys.path
+WEEK1_DIR = Path(__file__).resolve().parent
+ROOT_DIR = WEEK1_DIR.parent
+if str(ROOT_DIR) not in sys.path:
+    sys.path.insert(0, str(ROOT_DIR))
+if str(WEEK1_DIR) not in sys.path:
+    sys.path.insert(0, str(WEEK1_DIR))
+
+try:
+    from week_1.src.config import get_api_key_status, has_active_llm_key
+    from week_1.src.crew import run_research_pipeline
+except ImportError:
+    from src.config import get_api_key_status, has_active_llm_key
+    from src.crew import run_research_pipeline
 
 def print_banner():
     banner = """
@@ -28,7 +41,7 @@ def main():
     parser.add_argument(
         "--output",
         type=str,
-        default="outputs/sample_report_agentic_ai.md",
+        default="week_1/outputs/sample_report_agentic_ai.md",
         help="Output file path where the final Markdown report will be saved."
     )
     parser.add_argument(
@@ -44,7 +57,6 @@ def main():
 
     args = parser.parse_args()
 
-    # Display API Key status
     status = get_api_key_status()
     print("Environment Configuration:")
     for key, active in status.items():
@@ -58,7 +70,6 @@ def main():
     print(f"[Output File]  : {args.output}")
     print(f"[Execution Mode]: {'Demo / Local Simulation' if (args.demo or not has_active_llm_key()) else 'Live LLM Multi-Agent Orchestration'}")
 
-    # Run the pipeline
     output_path = Path(args.output)
     report = run_research_pipeline(
         topic=args.topic,

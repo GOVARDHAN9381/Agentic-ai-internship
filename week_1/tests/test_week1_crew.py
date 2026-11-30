@@ -1,6 +1,6 @@
 import pytest
 from pathlib import Path
-from src.crew import build_crew, run_research_pipeline
+from week_1.src.crew import build_crew, run_research_pipeline
 
 def test_build_crew():
     topic = "AI Safety in Agentic Systems"

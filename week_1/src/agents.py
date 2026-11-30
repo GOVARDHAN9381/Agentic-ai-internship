@@ -1,5 +1,8 @@
 from crewai import Agent
-from src.tools import research_search_tool, metric_synthesizer_tool
+try:
+    from week_1.src.tools import research_search_tool, metric_synthesizer_tool
+except ImportError:
+    from src.tools import research_search_tool, metric_synthesizer_tool
 
 def create_research_agent(llm=None) -> Agent:
     """

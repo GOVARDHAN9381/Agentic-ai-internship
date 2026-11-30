@@ -1,5 +1,5 @@
 import pytest
-from src.agents import create_research_agent, create_writer_agent, create_reviewer_agent
+from week_1.src.agents import create_research_agent, create_writer_agent, create_reviewer_agent
 
 def test_research_agent_creation():
     agent = create_research_agent()

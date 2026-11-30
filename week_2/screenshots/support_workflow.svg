@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="100%" height="100%" style="background:#0f172a; font-family:'Segoe UI',system-ui,-apple-system,sans-serif;">
+  <defs>
+    <linearGradient id="g-triage" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#38bdf8;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0284c7;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="g-response" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#a855f7;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#7e22ce;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="g-review" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#10b981;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#047857;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="g-tools" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f59e0b;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#d97706;stop-opacity:1" />
+    </linearGradient>
+    <filter id="card-shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#000000" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+
+  <!-- Title -->
+  <text x="480" y="45" text-anchor="middle" fill="#f8fafc" font-size="22" font-weight="700" letter-spacing="1">MULTI-AGENT CUSTOMER SUPPORT &amp; RESOLUTION SYSTEM</text>
+  <text x="480" y="72" text-anchor="middle" fill="#94a3b8" font-size="13">Agentic AI &amp; Multi-Agent Systems — Week 2 Incident Orchestration</text>
+
+  <!-- Input Query Node -->
+  <rect x="40" y="130" width="160" height="120" rx="12" fill="#1e293b" stroke="#334155" stroke-width="2" filter="url(#card-shadow)"/>
+  <text x="120" y="165" text-anchor="middle" fill="#38bdf8" font-size="14" font-weight="700">INCOMING TICKET</text>
+  <text x="120" y="190" text-anchor="middle" fill="#cbd5e1" font-size="11">Tech / Billing / Security</text>
+  <text x="120" y="210" text-anchor="middle" fill="#94a3b8" font-size="10">Enterprise, Pro, Free</text>
+  <text x="120" y="230" text-anchor="middle" fill="#64748b" font-size="10">Raw Customer Message</text>
+
+  <!-- Arrow 1 -->
+  <path d="M 200 190 L 250 190" stroke="#38bdf8" stroke-width="3" fill="none"/>
+  <polygon points="250,190 240,185 240,195" fill="#38bdf8"/>
+
+  <!-- Agent 1: Triage -->
+  <rect x="255" y="120" width="200" height="140" rx="12" fill="url(#g-triage)" filter="url(#card-shadow)"/>
+  <text x="355" y="155" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">🔍 Classification Agent</text>
+  <text x="355" y="180" text-anchor="middle" fill="#e0f2fe" font-size="12">Support Triage Specialist</text>
+  <text x="355" y="205" text-anchor="middle" fill="#bae6fd" font-size="11">• Intent &amp; Category Detection</text>
+  <text x="355" y="225" text-anchor="middle" fill="#bae6fd" font-size="11">• Urgency &amp; Sentiment Analysis</text>
+  <text x="355" y="245" text-anchor="middle" fill="#bae6fd" font-size="11">• Routing Matrix Assignment</text>
+
+  <!-- Arrow 2 -->
+  <path d="M 455 190 L 505 190" stroke="#a855f7" stroke-width="3" fill="none"/>
+  <polygon points="505,190 495,185 495,195" fill="#a855f7"/>
+
+  <!-- Agent 2: Response -->
+  <rect x="510" y="120" width="200" height="140" rx="12" fill="url(#g-response)" filter="url(#card-shadow)"/>
+  <text x="610" y="155" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">🛠️ Response Agent</text>
+  <text x="610" y="180" text-anchor="middle" fill="#f3e8ff" font-size="12">Solutions Specialist</text>
+  <text x="610" y="205" text-anchor="middle" fill="#e9d5ff" font-size="11">• Empathetic Formulations</text>
+  <text x="610" y="225" text-anchor="middle" fill="#e9d5ff" font-size="11">• Step-by-Step Resolution</text>
+  <text x="610" y="245" text-anchor="middle" fill="#e9d5ff" font-size="11">• Workaround Provision</text>
+
+  <!-- Arrow to Tools -->
+  <path d="M 610 260 L 610 320" stroke="#f59e0b" stroke-width="2" stroke-dasharray="4" fill="none"/>
+  <polygon points="610,320 605,310 615,310" fill="#f59e0b"/>
+
+  <!-- Domain Tools Box -->
+  <rect x="500" y="325" width="220" height="100" rx="10" fill="#1e293b" stroke="#f59e0b" stroke-width="2" filter="url(#card-shadow)"/>
+  <text x="610" y="350" text-anchor="middle" fill="#f59e0b" font-size="13" font-weight="700">Domain Support Tools</text>
+  <text x="610" y="375" text-anchor="middle" fill="#fde68a" font-size="11">📖 Knowledge Base Retriever</text>
+  <text x="610" y="395" text-anchor="middle" fill="#fde68a" font-size="11">💳 Refund &amp; SLA Validator</text>
+  <text x="610" y="415" text-anchor="middle" fill="#fde68a" font-size="11">⚡ Gateway Health Monitor</text>
+
+  <!-- Arrow 3 -->
+  <path d="M 710 190 L 755 190" stroke="#10b981" stroke-width="3" fill="none"/>
+  <polygon points="755,190 745,185 745,195" fill="#10b981"/>
+
+  <!-- Agent 3: Review -->
+  <rect x="760" y="120" width="170" height="140" rx="12" fill="url(#g-review)" filter="url(#card-shadow)"/>
+  <text x="845" y="155" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">🛡️ Review Agent</text>
+  <text x="845" y="180" text-anchor="middle" fill="#ecfdf5" font-size="12">QA &amp; Compliance</text>
+  <text x="845" y="205" text-anchor="middle" fill="#a7f3d0" font-size="11">• Policy &amp; SLA Audit</text>
+  <text x="845" y="225" text-anchor="middle" fill="#a7f3d0" font-size="11">• QA Score (0-100)</text>
+  <text x="845" y="245" text-anchor="middle" fill="#a7f3d0" font-size="11">• Dispatch Sign-Off</text>
+
+  <!-- Arrow 4: Down to Delivery -->
+  <path d="M 845 260 L 845 360 L 410 360 L 410 440" stroke="#38bdf8" stroke-width="3" fill="none"/>
+  <polygon points="410,440 405,430 415,430" fill="#38bdf8"/>
+
+  <!-- Final Certified Deliverable -->
+  <rect x="220" y="445" width="520" height="55" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-width="2" filter="url(#card-shadow)"/>
+  <text x="480" y="472" text-anchor="middle" fill="#38bdf8" font-size="13" font-weight="700">CERTIFIED RESOLUTION DISPATCHED TO CUSTOMER</text>
+  <text x="480" y="492" text-anchor="middle" fill="#94a3b8" font-size="11">Empathetic Resolution • SLA Compliant • Zero Security Violations • QA Certified</text>
+</svg>
