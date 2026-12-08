@@ -1,0 +1,74 @@
+[
+  {
+    "idea_id": "IDEA-01",
+    "platform": "LinkedIn",
+    "category": "Informative",
+    "content_format": "Thought Leadership Article",
+    "topic": "How ApexCode Systems Automates Complex Workflows Using AI & Modern Web Architecture",
+    "angle": "Architecture overview showing measurable speed and reliability gains",
+    "tone": "Professional"
+  },
+  {
+    "idea_id": "IDEA-02",
+    "platform": "Blogs",
+    "category": "Educational",
+    "content_format": "Industry Deep Dive",
+    "topic": "5 Signs Your Legacy Web App Needs an AI-Ready Architecture Upgrade",
+    "angle": "Diagnostic checklist for CTOs, product managers, and engineering teams",
+    "tone": "Professional"
+  },
+  {
+    "idea_id": "IDEA-03",
+    "platform": "LinkedIn",
+    "category": "Promotional",
+    "content_format": "Case Study Post",
+    "topic": "Client Impact Story: Cutting Operational Turnaround by 60% with ApexCode Systems",
+    "angle": "Outcome-driven case study with clear business metrics and CTA",
+    "tone": "Professional"
+  },
+  {
+    "idea_id": "IDEA-04",
+    "platform": "Blogs",
+    "category": "Educational",
+    "content_format": "Case Study",
+    "topic": "Engineering Deep Dive: Designing Resilient APIs & Multi-Agent Pipelines",
+    "angle": "Technical patterns for fault tolerance, observability, and clean handoffs",
+    "tone": "Professional"
+  },
+  {
+    "idea_id": "IDEA-05",
+    "platform": "LinkedIn",
+    "category": "Engaging",
+    "content_format": "Thought Leadership Article",
+    "topic": "Debate: Monolithic Prompts vs. Specialized Multi-Agent Systems in Production",
+    "angle": "Thought-provoking comparison inviting developer and architect feedback",
+    "tone": "Professional"
+  },
+  {
+    "idea_id": "IDEA-06",
+    "platform": "Blogs",
+    "category": "Promotional",
+    "content_format": "Industry Deep Dive",
+    "topic": "Book a Technical Architecture Discovery Session with ApexCode Systems",
+    "angle": "Consultative offer for custom AI integration and full-stack web delivery",
+    "tone": "Professional"
+  },
+  {
+    "idea_id": "IDEA-07",
+    "platform": "LinkedIn",
+    "category": "Informative",
+    "content_format": "Case Study Post",
+    "topic": "2026 Engineering Benchmark: Security, Latency, and Scalability Best Practices",
+    "angle": "Executive summary of production standards for modern digital products",
+    "tone": "Professional"
+  },
+  {
+    "idea_id": "IDEA-08",
+    "platform": "Blogs",
+    "category": "Informative",
+    "content_format": "Case Study",
+    "topic": "How ApexCode Systems Automates Complex Workflows Using AI & Modern Web Architecture (Blogs Edition #8)",
+    "angle": "Architecture overview showing measurable speed and reliability gains",
+    "tone": "Professional"
+  }
+]

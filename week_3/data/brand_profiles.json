@@ -1,0 +1,62 @@
+[
+  {
+    "id": "BRAND-01",
+    "brand_name": "Skillinf",
+    "industry": "Technology and Education",
+    "description": "An interactive internship and project-based learning platform empowering students to build real-world Agentic AI, software engineering, and cloud projects.",
+    "target_audience": "College students, aspiring AI engineers, and early-career software developers",
+    "objectives": "Drive student enrollments, showcase project portfolios, and grow organic community engagement",
+    "platforms": ["Instagram", "LinkedIn", "Blogs"],
+    "content_tone": "Informative",
+    "posting_frequency": "3 posts/week",
+    "campaign_duration": "Weekly (7 Days)",
+    "include_hashtags": true,
+    "include_cta": true,
+    "variations_per_post": 2
+  },
+  {
+    "id": "BRAND-02",
+    "brand_name": "NovaStack Labs",
+    "industry": "AI & Web Development",
+    "description": "A technology company offering custom AI automation, multi-agent workflows, and full-stack web development services.",
+    "target_audience": "Startup founders, CTOs, and digital product managers",
+    "objectives": "Attract B2B software leads and highlight modern AI & web engineering capabilities",
+    "platforms": ["Instagram", "LinkedIn"],
+    "content_tone": "Creative",
+    "posting_frequency": "5 posts/week",
+    "campaign_duration": "Weekly (7 Days)",
+    "include_hashtags": true,
+    "include_cta": true,
+    "variations_per_post": 3
+  },
+  {
+    "id": "BRAND-03",
+    "brand_name": "ThreadCraft Apparel",
+    "industry": "Online Clothing Store",
+    "description": "An online clothing store offering breathable everyday essentials, seasonal capsule wardrobes, and modern streetwear.",
+    "target_audience": "Young professionals and style-conscious online shoppers aged 20-35",
+    "objectives": "Boost seasonal collection sales, drive store traffic, and encourage community engagement",
+    "platforms": ["Facebook", "Instagram"],
+    "content_tone": "Friendly",
+    "posting_frequency": "3 posts/week",
+    "campaign_duration": "Weekly (7 Days)",
+    "include_hashtags": true,
+    "include_cta": true,
+    "variations_per_post": 2
+  },
+  {
+    "id": "BRAND-04",
+    "brand_name": "ApexCode Systems",
+    "industry": "Software Development",
+    "description": "A software development company specializing in scalable cloud microservices, DevOps automation, and enterprise API platforms.",
+    "target_audience": "Enterprise engineering leaders, VPs of Technology, and solution architects",
+    "objectives": "Establish technical authority and generate enterprise consulting inquiries",
+    "platforms": ["LinkedIn", "Blogs"],
+    "content_tone": "Professional",
+    "posting_frequency": "3 posts/week",
+    "campaign_duration": "Monthly (30 Days)",
+    "include_hashtags": true,
+    "include_cta": true,
+    "variations_per_post": 2
+  }
+]

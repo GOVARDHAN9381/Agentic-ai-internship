@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 540" width="100%" height="100%" style="background:#0f172a; font-family:'Segoe UI',system-ui,-apple-system,sans-serif;">
+  <defs>
+    <linearGradient id="g-res" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#38bdf8;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0284c7;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="g-plan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#6366f1;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#4338ca;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="g-write" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#a855f7;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#7e22ce;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="g-edit" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#10b981;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#047857;stop-opacity:1" />
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <!-- Title -->
+  <text x="500" y="42" text-anchor="middle" fill="#f8fafc" font-size="22" font-weight="700" letter-spacing="1">AI CONTENT PLANNING &amp; CREATION TEAM</text>
+  <text x="500" y="68" text-anchor="middle" fill="#94a3b8" font-size="13">Agentic AI &amp; Multi-Agent Systems — Week 3: 4-Agent Sequential Workflow</text>
+
+  <!-- Brand Input Box -->
+  <rect x="40" y="105" width="920" height="72" rx="12" fill="#1e293b" stroke="#334155" stroke-width="2" filter="url(#shadow)"/>
+  <text x="500" y="133" text-anchor="middle" fill="#38bdf8" font-size="14" font-weight="700">BRAND &amp; CAMPAIGN INPUT INTERFACE (STREAMLIT UI / CLI)</text>
+  <text x="500" y="157" text-anchor="middle" fill="#cbd5e1" font-size="12">Brand Name • Industry • Description • Target Audience • Platforms (IG, LinkedIn, FB, Blogs) • Tone • Frequency &amp; Duration</text>
+
+  <!-- Down Arrow -->
+  <path d="M 500 177 L 500 207" stroke="#38bdf8" stroke-width="3" fill="none"/>
+  <polygon points="500,207 495,197 505,197" fill="#38bdf8"/>
+
+  <!-- Agent 1: Research -->
+  <rect x="40" y="215" width="210" height="155" rx="12" fill="url(#g-res)" filter="url(#shadow)"/>
+  <text x="145" y="248" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">🔍 Research Agent</text>
+  <text x="145" y="272" text-anchor="middle" fill="#e0f2fe" font-size="11" font-weight="600">Market &amp; Brand Strategist</text>
+  <text x="145" y="298" text-anchor="middle" fill="#bae6fd" font-size="11">• Brand &amp; Product Audit</text>
+  <text x="145" y="318" text-anchor="middle" fill="#bae6fd" font-size="11">• Audience Pain Points</text>
+  <text x="145" y="338" text-anchor="middle" fill="#bae6fd" font-size="11">• Industry Trend Mining</text>
+
+  <path d="M 250 292 L 275 292" stroke="#6366f1" stroke-width="3" fill="none"/>
+  <polygon points="275,292 265,287 265,297" fill="#6366f1"/>
+
+  <!-- Agent 2: Planning -->
+  <rect x="280" y="215" width="210" height="155" rx="12" fill="url(#g-plan)" filter="url(#shadow)"/>
+  <text x="385" y="248" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">🗓️ Planning Agent</text>
+  <text x="385" y="272" text-anchor="middle" fill="#e0e7ff" font-size="11" font-weight="600">Content Calendar Planner</text>
+  <text x="385" y="298" text-anchor="middle" fill="#c7d2fe" font-size="11">• Unique Topic Ideation</text>
+  <text x="385" y="318" text-anchor="middle" fill="#c7d2fe" font-size="11">• Weekly / Monthly Dates</text>
+  <text x="385" y="338" text-anchor="middle" fill="#c7d2fe" font-size="11">• Zero Topic Repetition</text>
+
+  <path d="M 490 292 L 515 292" stroke="#a855f7" stroke-width="3" fill="none"/>
+  <polygon points="515,292 505,287 505,297" fill="#a855f7"/>
+
+  <!-- Agent 3: Writing -->
+  <rect x="520" y="215" width="210" height="155" rx="12" fill="url(#g-write)" filter="url(#shadow)"/>
+  <text x="625" y="248" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">✍️ Writing Agent</text>
+  <text x="625" y="272" text-anchor="middle" fill="#f3e8ff" font-size="11" font-weight="600">Multi-Platform Copywriter</text>
+  <text x="625" y="298" text-anchor="middle" fill="#e9d5ff" font-size="11">• Captions, Posts &amp; Blogs</text>
+  <text x="625" y="318" text-anchor="middle" fill="#e9d5ff" font-size="11">• Tone Calibration &amp; CTAs</text>
+  <text x="625" y="338" text-anchor="middle" fill="#e9d5ff" font-size="11">• Hashtags &amp; Variations</text>
+
+  <path d="M 730 292 L 755 292" stroke="#10b981" stroke-width="3" fill="none"/>
+  <polygon points="755,292 745,287 745,297" fill="#10b981"/>
+
+  <!-- Agent 4: Editing -->
+  <rect x="760" y="215" width="200" height="155" rx="12" fill="url(#g-edit)" filter="url(#shadow)"/>
+  <text x="860" y="248" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">✨ Editing Agent</text>
+  <text x="860" y="272" text-anchor="middle" fill="#ecfdf5" font-size="11" font-weight="600">Chief Editor &amp; Brand QA</text>
+  <text x="860" y="298" text-anchor="middle" fill="#a7f3d0" font-size="11">• Grammar &amp; Spelling Fix</text>
+  <text x="860" y="318" text-anchor="middle" fill="#a7f3d0" font-size="11">• Voice &amp; Platform Match</text>
+  <text x="860" y="338" text-anchor="middle" fill="#a7f3d0" font-size="11">• Quality Score &amp; Review</text>
+
+  <!-- Output Arrow -->
+  <path d="M 860 370 L 860 408 L 500 408 L 500 428" stroke="#38bdf8" stroke-width="3" fill="none"/>
+  <polygon points="500,428 495,418 505,418" fill="#38bdf8"/>
+
+  <!-- Output Box -->
+  <rect x="110" y="432" width="780" height="75" rx="12" fill="#1e293b" stroke="#38bdf8" stroke-width="2" filter="url(#shadow)"/>
+  <text x="500" y="462" text-anchor="middle" fill="#38bdf8" font-size="14" font-weight="700">CONTENT MANAGER &amp; PUBLISHING HUB (SQLITE + JSON + CSV + MARKDOWN)</text>
+  <text x="500" y="487" text-anchor="middle" fill="#cbd5e1" font-size="12">Interactive Calendar Table • Manual Draft Editing &amp; Approval • Multi-Format Export</text>
+</svg>

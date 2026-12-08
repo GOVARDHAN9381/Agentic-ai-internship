@@ -1,0 +1,20 @@
+# Core Multi-Agent Framework
+crewai>=1.15.0
+crewai-tools>=1.15.0
+
+# LLM & Integrations
+langchain-core
+langchain-community
+litellm
+
+# Environment, Data & Utilities
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+pandas>=2.0.0
+requests>=2.31.0
+
+# Web Dashboard
+streamlit>=1.35.0
+
+# Testing
+pytest>=8.0.0

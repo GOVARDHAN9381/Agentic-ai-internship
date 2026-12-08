@@ -3,7 +3,7 @@
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
 [![CrewAI Framework](https://img.shields.io/badge/CrewAI-1.15.20-orange.svg)](https://crewai.com)
 [![Streamlit UI](https://img.shields.io/badge/Streamlit-1.55-red.svg)](https://streamlit.io)
-[![Test Suite](https://img.shields.io/badge/Tests-Passing%20(13%2F13)-brightgreen.svg)]()
+[![Test Suite](https://img.shields.io/badge/Tests-Passing%20(21%2F21)-brightgreen.svg)]()
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![GitHub Profile](https://img.shields.io/badge/GitHub-GOVARDHAN9381-181717.svg)](https://github.com/GOVARDHAN9381)
 
@@ -15,24 +15,34 @@ Welcome to the **Agentic AI & Multi-Agent Systems** internship portfolio reposit
 
 ```
 Agentic-ai-internship/
-├── week_1/                     # Week 1: AI Research and Report Generator
-│   ├── src/                    # Research, Writer, and Reviewer Agents
-│   ├── outputs/                # Executive Research Reports (Agentic AI, Quantum Computing)
-│   ├── tests/                  # Unit and integration test suite
-│   ├── main.py / app.py        # CLI & Streamlit Web Dashboard
-│   └── README.md               # Week 1 Detailed Documentation
+├── week_1/                       # Week 1: AI Research and Report Generator
+│   ├── src/                      # Research, Writer, and Reviewer Agents
+│   ├── outputs/                  # Executive Research Reports (Agentic AI, Quantum Computing)
+│   ├── tests/                    # Unit and integration test suite
+│   ├── main.py / app.py          # CLI & Streamlit Web Dashboard
+│   └── README.md                 # Week 1 Detailed Documentation
 │
-├── week_2/                     # Week 2: Multi-Agent Customer Support System
-│   ├── data/                   # 5 Sample Query Archetypes & Knowledge Base
-│   ├── src/                    # Classification, Response, and QA Review Agents
-│   ├── outputs/                # Test Results, Benchmarks & Final Engineering Report
-│   ├── tests/                  # Unit & Query Type Integration Tests
-│   ├── main.py / app.py        # CLI (Batch/Single) & Streamlit Ticket Dashboard
-│   └── README.md               # Week 2 Detailed Documentation
+├── week_2/                       # Week 2: Multi-Agent Customer Support System
+│   ├── data/                     # 5 Sample Query Archetypes & Knowledge Base
+│   ├── src/                      # Classification, Response, and QA Review Agents
+│   ├── outputs/                  # Test Results, Benchmarks & Final Engineering Report
+│   ├── tests/                    # Unit & Query Type Integration Tests
+│   ├── main.py / app.py          # CLI (Batch/Single) & Streamlit Ticket Dashboard
+│   └── README.md                 # Week 2 Detailed Documentation
 │
-├── run_week1.bat / run_week2.bat # One-click launch scripts for Windows
-├── requirements.txt            # Consolidated dependencies
-└── README.md                   # Master Portfolio Documentation
+├── week_3/                       # Week 3: AI Content Planning and Creation Team
+│   ├── backend/                  # Research, Planning, Writing & Editing Agents + Calendar & Manager
+│   ├── frontend/                 # Streamlit Content Studio UI & custom CSS
+│   ├── data/                     # Sample Brand Profiles, Content Ideas & Content Calendars
+│   ├── outputs/                  # Generated Multi-Platform Campaign Packages
+│   ├── screenshots/              # Architecture Diagram & Execution Trace
+│   ├── tests/                    # Recorded Test Cases (test_cases.md) & Automated Pytest Suite
+│   ├── main.py                   # CLI Runner (--brand-id, --all-presets, --run-tests)
+│   └── README.md                 # Week 3 Detailed Documentation
+│
+├── run_week1.bat / run_week2.bat / run_week3.bat # One-click launch scripts for Windows
+├── requirements.txt              # Consolidated dependencies
+└── README.md                     # Master Portfolio Documentation
 ```
 
 ---
@@ -55,11 +65,19 @@ Agentic-ai-internship/
   1. 🔍 **Support Triage Specialist (Classification Agent):** Classifies intent (Technical, Billing, Account Security, Product, General), determines urgency (Critical-Low), tracks sentiment, and extracts entities.
   2. 🛠️ **Solutions Specialist (Response Agent):** Consults official knowledge bases and policy tools to formulate clear resolutions, code workarounds, and proactive timelines.
   3. 🛡️ **QA & Compliance Auditor (Review Agent):** Enforces data privacy (GDPR/SOC 2), ensures zero security bypasses on MFA queries, calculates QA scores (0-100), and issues sign-off certificates.
-* **Benchmark Highlights:**
-  * **Classification Accuracy:** **100.0%** across all 5 customer support archetypes.
-  * **Average QA Quality Score:** **97.2 / 100**.
-  * **SLA & Policy Adherence:** **100.0%**.
+* **Benchmark Highlights:** **100.0%** classification accuracy, **97.2 / 100** average QA score, **100.0%** SLA & policy adherence.
 * **Key Deliverables:** CLI (`week_2/main.py --batch`), Streamlit Interactive Support Console (`week_2/app.py`), [Batch Test Report](week_2/outputs/test_results.md), [Executive Engineering Report](week_2/outputs/final_customer_support_report.md).
+
+---
+
+### 📣 [Week 3: AI Content Planning and Creation Team](week_3/README.md)
+* **Objective:** Build an advanced multi-agent AI content planning, calendaring, copywriting, and editorial QA system supporting brand profiles, multiple platforms (Instagram, LinkedIn, Facebook, Blogs), customizable tones, non-repetitive content variations, and interactive approval/export.
+* **Agent Team:**
+  1. 🔍 **Research Agent (`research_agent.py`):** Researches brand identity, products, target audience pain points, and industry trends.
+  2. 🗓️ **Planning Agent (`planning_agent.py` + `calendar_generator.py`):** Generates unique, non-repetitive content ideas and structured weekly/monthly content calendars.
+  3. ✍️ **Writing Agent (`writing_agent.py`):** Crafts platform-specific captions, posts, headlines, blogs, hashtags, CTAs, and up to 5 distinct content variations per topic.
+  4. ✨ **Editing Agent (`editing_agent.py`):** Fixes grammar/spelling while preserving meaning, verifies brand voice consistency, eliminates repetition, and scores editorial quality.
+* **Key Deliverables:** Streamlit Content Studio (`week_3/frontend/app.py`), CLI (`week_3/main.py`), [Recorded Test Cases (`test_cases.md`)](week_3/tests/test_cases.md), [Sample Brand Profiles](week_3/data/brand_profiles.json), and generated campaign outputs in `week_3/outputs/`.
 
 ---
 
@@ -73,82 +91,57 @@ cd Agentic-ai-internship
 
 ### 2. Environment Setup
 ```bash
-# Create and activate virtual environment
 python -m venv venv
-
-# Windows
+# Windows:
 venv\Scripts\activate
-# Linux/macOS
+# Linux/macOS:
 source venv/bin/activate
 
-# Install dependencies
 pip install -r requirements.txt
 ```
 
 ### 3. API Key Configuration (Optional)
-The platform includes built-in high-fidelity **Simulation & Offline Demo Modes** that run immediately out-of-the-box without requiring paid API keys!
-
-To connect live cloud LLMs, copy `.env.example` to `.env`:
-```bash
-cp .env.example .env
-```
-Supports OpenAI (`gpt-4o-mini`), Google Gemini (`gemini-1.5-flash`), Groq (`llama-3.1-70b`), and Anthropic (`claude-3-5-sonnet`).
+All three weeks include built-in **Simulation & Offline Demo Modes** that run immediately without paid API keys. To connect live cloud LLMs, copy `.env.example` to `.env` and add your API key (`OPENAI_API_KEY`, `GEMINI_API_KEY`, `GROQ_API_KEY`, or `ANTHROPIC_API_KEY`).
 
 ---
 
 ## 💻 How to Run
 
-### Running Week 1 (Research & Report Generator)
+### Week 1 (Research & Report Generator)
 ```bash
-# Run CLI
 python week_1/main.py --topic "Autonomous Agent Architecture in 2026"
-
-# Run Interactive Web UI
 streamlit run week_1/app.py
 ```
 
-### Running Week 2 (Customer Support System)
+### Week 2 (Customer Support System)
 ```bash
-# Run Automated Batch Benchmark Suite Across All 5 Query Archetypes
 python week_2/main.py --batch
-
-# Process a Specific Ticket
-python week_2/main.py --ticket-id TICKET-101
-
-# Process a Custom Customer Query
-python week_2/main.py --custom-query "Getting 504 timeouts on /v1/chat/completions" --customer-tier Enterprise
-
-# Run Interactive Web Console
 streamlit run week_2/app.py
+```
+
+### Week 3 (AI Content Planning & Creation Team)
+```bash
+# Run interactive Streamlit Studio
+streamlit run week_3/frontend/app.py
+
+# Run 8-scenario test suite and generate week_3/tests/test_cases.md
+python week_3/main.py --run-tests
+
+# Generate campaigns for all sample brands
+python week_3/main.py --all-presets
 ```
 
 ---
 
-## 🧪 Comprehensive Automated Test Suite
+## 🧪 Automated Test Suite
 
-Run the full automated test suite covering all Week 1 and Week 2 agents, tasks, and integration flows:
+Run all automated tests across Weeks 1, 2, and 3:
 
 ```bash
-python -m pytest week_1/tests week_2/tests -v
+python -m pytest week_1/tests week_2/tests week_3/tests -v
 ```
 
-**Result: 13 / 13 Tests Passing (100% Pass Rate)**
-
-```
-week_1/tests/test_week1_agents.py::test_research_agent_creation PASSED   [  7%]
-week_1/tests/test_week1_agents.py::test_writer_agent_creation PASSED     [ 15%]
-week_1/tests/test_week1_agents.py::test_reviewer_agent_creation PASSED   [ 23%]
-week_1/tests/test_week1_crew.py::test_build_crew PASSED                  [ 30%]
-week_1/tests/test_week1_crew.py::test_run_simulation_pipeline PASSED     [ 38%]
-week_1/tests/test_week1_tasks.py::test_tasks_creation_and_dependencies PASSED [ 46%]
-week_2/tests/test_week2_agents.py::test_classification_agent_creation PASSED [ 53%]
-week_2/tests/test_week2_agents.py::test_response_agent_creation PASSED   [ 61%]
-week_2/tests/test_week2_agents.py::test_review_agent_creation PASSED     [ 69%]
-week_2/tests/test_week2_queries.py::test_process_technical_support_ticket PASSED [ 76%]
-week_2/tests/test_week2_queries.py::test_process_billing_ticket PASSED   [ 84%]
-week_2/tests/test_week2_queries.py::test_batch_evaluation_flow PASSED    [ 92%]
-week_2/tests/test_week2_tasks.py::test_tasks_coordination_and_dependencies PASSED [100%]
-```
+**Result: 21 / 21 Tests Passing (100% Pass Rate)**
 
 ---
 
@@ -158,4 +151,4 @@ week_2/tests/test_week2_tasks.py::test_tasks_coordination_and_dependencies PASSE
 * **GitHub Profile:** [@GOVARDHAN9381](https://github.com/GOVARDHAN9381)
 * **Repository:** [GOVARDHAN9381/Agentic-ai-internship](https://github.com/GOVARDHAN9381/Agentic-ai-internship)
 * **Program:** Agentic AI & Multi-Agent Systems Internship (Skillinf)
-* **Deliverables:** Week 1 & Week 2 Complete Implementations
+* **Deliverables:** Week 1, Week 2 & Week 3 Complete Implementations
