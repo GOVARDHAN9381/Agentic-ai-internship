@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Travel Planning Multi-Agent System</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="container hero-inner">
+      <div>
+        <span class="badge">Week 4 • Multi-Agent Travel Planner</span>
+        <h1>🧭 AI Travel Planning Multi-Agent System</h1>
+        <p>Coordinated Destination, Activity, Budget, and Itinerary AI Agents generating personalized day-by-day travel plans.</p>
+      </div>
+      <div class="preset-bar">
+        <span class="preset-label">Quick Presets:</span>
+        <button type="button" class="btn-chip" data-preset="hill3">Coimbatore • Hill Stations (₹10k / 3d)</button>
+        <button type="button" class="btn-chip" data-preset="adv5">Adventure & Trekking (₹25k / 5d)</button>
+        <button type="button" class="btn-chip" data-preset="beach4">Beaches & Food (₹15k / 4d)</button>
+        <button type="button" class="btn-chip" data-preset="low2">Low Budget Test (₹2k / 5d)</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container layout-grid">
+    <!-- Left Sidebar: User Preferences -->
+    <section class="panel form-panel">
+      <h2>1. Trip Preferences</h2>
+      <form id="travelForm">
+        <div class="field">
+          <label for="startLocation">Starting Location</label>
+          <input id="startLocation" type="text" value="Coimbatore" required />
+        </div>
+
+        <div class="field">
+          <label for="preference">Destination Preference</label>
+          <select id="preference">
+            <option value="Hill Stations">Hill Stations</option>
+            <option value="Beaches">Beaches</option>
+            <option value="Adventure">Adventure & Trekking</option>
+            <option value="History">History & Heritage</option>
+            <option value="Nature">Nature & Wildlife</option>
+          </select>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="budgetInr">Budget (INR ₹)</label>
+            <input id="budgetInr" type="number" min="1000" step="500" value="10000" required />
+          </div>
+          <div class="field">
+            <label for="durationDays">Duration (Days)</label>
+            <input id="durationDays" type="number" min="1" max="14" value="3" required />
+          </div>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="travelers">Travelers</label>
+            <input id="travelers" type="number" min="1" max="12" value="1" required />
+          </div>
+          <div class="field">
+            <label for="transportPref">Transport Preference</label>
+            <select id="transportPref">
+              <option value="Any">Best / Affordable</option>
+              <option value="Bus">Bus</option>
+              <option value="Train">Train</option>
+              <option value="Cab">Cab / Car</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field">
+          <label>Interests</label>
+          <div class="chips-grid" id="interestsGroup">
+            <label class="check-chip"><input type="checkbox" value="Nature" checked /> Nature</label>
+            <label class="check-chip"><input type="checkbox" value="Sightseeing" checked /> Sightseeing</label>
+            <label class="check-chip"><input type="checkbox" value="Photography" checked /> Photography</label>
+            <label class="check-chip"><input type="checkbox" value="Adventure" /> Adventure</label>
+            <label class="check-chip"><input type="checkbox" value="Trekking" /> Trekking</label>
+            <label class="check-chip"><input type="checkbox" value="Beaches" /> Beaches</label>
+            <label class="check-chip"><input type="checkbox" value="Food" /> Food</label>
+            <label class="check-chip"><input type="checkbox" value="History" /> History</label>
+            <label class="check-chip"><input type="checkbox" value="Shopping" /> Shopping</label>
+          </div>
+        </div>
+
+        <button type="submit" class="btn-primary" id="generateBtn">🚀 Plan My Trip with 4 AI Agents</button>
+      </form>
+    </section>
+
+    <!-- Right Main Workspace: Agent Results & Itinerary -->
+    <section class="results-column">
+      <div id="agentPipeline" class="pipeline-bar">
+        <div class="agent-step" id="step1"><span>1. Destination Agent</span><small>Waiting</small></div>
+        <div class="agent-step" id="step2"><span>2. Activity Agent</span><small>Waiting</small></div>
+        <div class="agent-step" id="step3"><span>3. Budget Agent</span><small>Waiting</small></div>
+        <div class="agent-step" id="step4"><span>4. Itinerary Agent</span><small>Waiting</small></div>
+      </div>
+
+      <div id="emptyState" class="panel empty-state">
+        <h3>Ready to build your personalized trip</h3>
+        <p>Enter your starting location, budget, duration, and interests on the left — or pick a quick preset above.</p>
+      </div>
+
+      <div id="planResults" class="hidden">
+        <!-- Warning Banner if over budget -->
+        <div id="budgetAlert" class="alert hidden"></div>
+
+        <!-- Destination & Travel Info -->
+        <div class="panel">
+          <div class="panel-header">
+            <div>
+              <span class="pill" id="destStatePill"></span>
+              <h2 id="destTitle">Destination</h2>
+            </div>
+            <div class="export-actions">
+              <button type="button" class="btn-secondary" id="downloadMdBtn">📥 Download .MD</button>
+              <button type="button" class="btn-secondary" id="downloadJsonBtn">🗂️ Download .JSON</button>
+              <button type="button" class="btn-secondary" id="printBtn">🖨️ Print</button>
+            </div>
+          </div>
+
+          <div class="info-grid">
+            <div class="info-card">
+              <span class="muted">Distance & Transit</span>
+              <strong id="routeSummary">—</strong>
+              <small id="routeSource" class="source-tag"></small>
+            </div>
+            <div class="info-card">
+              <span class="muted">Weather & Best Season</span>
+              <strong id="weatherSummary">—</strong>
+              <small id="weatherSource" class="source-tag"></small>
+            </div>
+            <div class="info-card">
+              <span class="muted">Estimated Total vs Budget</span>
+              <strong id="budgetHeadline">—</strong>
+              <small id="stayTierText" class="source-tag"></small>
+            </div>
+          </div>
+
+          <p class="advisory" id="safetyAdvisory"></p>
+        </div>
+
+        <!-- Edit & Regenerate Controls -->
+        <div class="panel">
+          <h3>✏️ Edit & Regenerate Plan</h3>
+          <div class="edit-grid">
+            <div class="field">
+              <label for="editDestSelect">Switch Destination</label>
+              <select id="editDestSelect"></select>
+            </div>
+            <div class="field">
+              <label for="editBudgetInput">Adjust Budget (₹)</label>
+              <input id="editBudgetInput" type="number" min="1000" step="500" />
+            </div>
+            <div class="field">
+              <label for="editDurationInput">Change Duration (Days)</label>
+              <input id="editDurationInput" type="number" min="1" max="14" />
+            </div>
+            <div class="field align-end">
+              <button type="button" class="btn-primary" id="regenerateBtn">🔄 Regenerate Itinerary</button>
+            </div>
+          </div>
+          <div class="field">
+            <label>Included Activities (uncheck any activity to exclude & regenerate):</label>
+            <div id="activityToggleList" class="chips-grid"></div>
+          </div>
+        </div>
+
+        <!-- Budget Breakdown -->
+        <div class="panel">
+          <h3>💰 Estimated Budget Breakdown</h3>
+          <p class="muted small-note" id="budgetDisclaimer"></p>
+          <table class="budget-table">
+            <thead>
+              <tr><th>Category</th><th>Details</th><th class="num">Estimate (INR)</th></tr>
+            </thead>
+            <tbody id="budgetTableBody"></tbody>
+          </table>
+          <ul id="optimizationTips" class="tips-list"></ul>
+        </div>
+
+        <!-- Day-by-Day Itinerary -->
+        <div class="panel">
+          <h3>🗓️ Day-by-Day Schedule</h3>
+          <div id="itineraryTimeline" class="timeline"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

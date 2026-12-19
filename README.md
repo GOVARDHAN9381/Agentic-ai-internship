@@ -40,7 +40,17 @@ Agentic-ai-internship/
 │   ├── main.py                   # CLI Runner (--brand-id, --all-presets, --run-tests)
 │   └── README.md                 # Week 3 Detailed Documentation
 │
-├── run_week1.bat / run_week2.bat / run_week3.bat # One-click launch scripts for Windows
+├── week_4/                       # Week 4: AI Travel Planning Multi-Agent System
+│   ├── backend/                  # Destination, Activity, Budget & Itinerary Agents + REST API
+│   ├── frontend/                 # Interactive HTML / CSS / JS Travel Planner UI
+│   ├── data/                     # Verified Destinations, Activities & Sample Itineraries
+│   ├── outputs/                  # Generated Trip Reports (.md)
+│   ├── screenshots/              # Architecture Diagram & Execution Trace
+│   ├── tests/                    # Recorded Test Cases (test_cases.md) & Automated Unit Tests
+│   ├── main.py                   # CLI Runner & Web Server Launcher (--serve, --run-tests)
+│   └── README.md                 # Week 4 Detailed Documentation
+│
+├── run_week1.bat / run_week2.bat / run_week3.bat / run_week4.bat # Windows launchers
 ├── requirements.txt              # Consolidated dependencies
 └── README.md                     # Master Portfolio Documentation
 ```
@@ -78,6 +88,17 @@ Agentic-ai-internship/
   3. ✍️ **Writing Agent (`writing_agent.py`):** Crafts platform-specific captions, posts, headlines, blogs, hashtags, CTAs, and up to 5 distinct content variations per topic.
   4. ✨ **Editing Agent (`editing_agent.py`):** Fixes grammar/spelling while preserving meaning, verifies brand voice consistency, eliminates repetition, and scores editorial quality.
 * **Key Deliverables:** Streamlit Content Studio (`week_3/frontend/app.py`), CLI (`week_3/main.py`), [Recorded Test Cases (`test_cases.md`)](week_3/tests/test_cases.md), [Sample Brand Profiles](week_3/data/brand_profiles.json), and generated campaign outputs in `week_3/outputs/`.
+
+---
+
+### 🧭 [Week 4: AI Travel Planning Multi-Agent System](week_4/README.md)
+* **Objective:** Build an end-to-end personalized travel planner powered by 4 coordinated AI agents that match destinations to user preferences and budget, curate activities, estimate itemized expenses, generate timed day-by-day itineraries, and let users edit and regenerate plans.
+* **Agent Team:**
+  1. 📍 **Destination Recommendation Agent (`destination_agent.py`):** Matches destinations to preferences, interests, distance, and budget; flags low-budget limits and proposes affordable alternatives.
+  2. 🎯 **Activity Planning Agent (`activity_agent.py`):** Curates sightseeing, nature/trekking, beaches, food, shopping, and photography spots with pacing and durations.
+  3. 💰 **Budget Planning Agent (`budget_agent.py`):** Estimates intercity transit, accommodation, meals, tickets, local transit, and ~8% contingency with explicit estimate disclaimers.
+  4. 🗓️ **Itinerary Planning Agent (`itinerary_agent.py`):** Builds day-by-day timed schedules accounting for transit hours, weather, and safety advisories.
+* **Key Deliverables:** Interactive HTML/CSS/JS Frontend + REST API (`week_4/frontend/`, `week_4/backend/app.py`), CLI (`week_4/main.py`), [Recorded Test Cases (`test_cases.md`)](week_4/tests/test_cases.md), [Sample Itineraries](week_4/data/sample_itineraries.json), and generated trip plans in `week_4/outputs/`.
 
 ---
 
@@ -131,17 +152,29 @@ python week_3/main.py --run-tests
 python week_3/main.py --all-presets
 ```
 
+### Week 4 (AI Travel Planning Multi-Agent System)
+```bash
+# Start web server (HTML/CSS/JS UI + REST API at http://127.0.0.1:5004)
+python week_4/main.py --serve
+
+# Run 6-scenario test table and generate week_4/tests/test_cases.md
+python week_4/main.py --run-tests
+
+# Generate a custom trip plan via CLI
+python week_4/main.py --start Coimbatore --preference "Hill Stations" --budget 10000 --duration 3 --interests "Nature,Sightseeing,Photography"
+```
+
 ---
 
 ## 🧪 Automated Test Suite
 
-Run all automated tests across Weeks 1, 2, and 3:
+Run Week 4 unit & integration tests:
 
 ```bash
-python -m pytest week_1/tests week_2/tests week_3/tests -v
+python -m unittest discover -s week_4/tests -p "test_*.py" -v
 ```
 
-**Result: 21 / 21 Tests Passing (100% Pass Rate)**
+*(Weeks 1–3 additionally include 21 pytest tests in `week_1/tests`, `week_2/tests`, and `week_3/tests`.)*
 
 ---
 
@@ -151,4 +184,4 @@ python -m pytest week_1/tests week_2/tests week_3/tests -v
 * **GitHub Profile:** [@GOVARDHAN9381](https://github.com/GOVARDHAN9381)
 * **Repository:** [GOVARDHAN9381/Agentic-ai-internship](https://github.com/GOVARDHAN9381/Agentic-ai-internship)
 * **Program:** Agentic AI & Multi-Agent Systems Internship (Skillinf)
-* **Deliverables:** Week 1, Week 2 & Week 3 Complete Implementations
+* **Deliverables:** Week 1, Week 2, Week 3 & Week 4 Complete Implementations

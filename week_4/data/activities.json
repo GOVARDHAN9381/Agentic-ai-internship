@@ -1,0 +1,66 @@
+{
+  "DEST-OOTY": [
+    {"name": "Government Botanical Garden", "category": "Nature", "best_time": "09:00 AM - 11:30 AM", "duration_hours": 2.5, "est_cost_inr": 100, "note": "55-acre terraced gardens with rare flora and fossil tree."},
+    {"name": "Doddabetta Peak Viewpoint", "category": "Photography", "best_time": "08:00 AM - 10:00 AM", "duration_hours": 1.5, "est_cost_inr": 50, "note": "Highest point in the Nilgiris; best clear views early morning."},
+    {"name": "Tea Factory & Chocolate Museum", "category": "Food", "best_time": "12:00 PM - 01:30 PM", "duration_hours": 1.5, "est_cost_inr": 120, "note": "Live Nilgiri tea processing tour and tasting."},
+    {"name": "Ooty Lake Boating & Walk", "category": "Sightseeing", "best_time": "03:30 PM - 05:30 PM", "duration_hours": 2.0, "est_cost_inr": 350, "note": "Pedal/row boating surrounded by eucalyptus trees."},
+    {"name": "Sim's Park & Dolphin's Nose (Coonoor)", "category": "Nature", "best_time": "09:30 AM - 01:00 PM", "duration_hours": 3.5, "est_cost_inr": 150, "note": "Scenic tea-valley vistas and Catherine Falls distant view."},
+    {"name": "Nilgiri Mountain Toy Train Joyride", "category": "Sightseeing", "best_time": "02:00 PM - 03:30 PM", "duration_hours": 1.5, "est_cost_inr": 250, "note": "UNESCO heritage rail ride between Ooty and Coonoor."},
+    {"name": "Earl's Secret / Nahar Sidewalk Cafe", "category": "Food", "best_time": "07:00 PM - 08:30 PM", "duration_hours": 1.5, "est_cost_inr": 450, "note": "Warm local Nilgiri meals and homemade chocolates."}
+  ],
+  "DEST-VALPARAI": [
+    {"name": "Aliyar Dam & Monkey Falls", "category": "Nature", "best_time": "08:30 AM - 11:00 AM", "duration_hours": 2.5, "est_cost_inr": 80, "note": "Foothill reservoir stop before climbing the 40 hairpin bends."},
+    {"name": "Loam's Viewpoint (9th Hairpin Bend)", "category": "Photography", "best_time": "11:30 AM - 12:30 PM", "duration_hours": 1.0, "est_cost_inr": 0, "note": "Panoramic bird's-eye view of Aliyar valley."},
+    {"name": "Nallamudi Poonjolai Tea Estate Viewpoint", "category": "Nature", "best_time": "03:30 PM - 05:30 PM", "duration_hours": 2.0, "est_cost_inr": 100, "note": "Short forest walk opening onto Anamalai valley cliffs."},
+    {"name": "Sholayar Dam & Athirappilly Route Edge", "category": "Sightseeing", "best_time": "09:30 AM - 12:30 PM", "duration_hours": 3.0, "est_cost_inr": 50, "note": "Asia's second-deepest reservoir surrounded by tea estates."},
+    {"name": "Chinnakallar Falls Suspension Bridge", "category": "Adventure", "best_time": "02:00 PM - 04:30 PM", "duration_hours": 2.5, "est_cost_inr": 50, "note": "Wettest spot in Tamil Nadu with dense rainforest bridge trail."},
+    {"name": "Koozhangal River & Local Mess Lunch", "category": "Food", "best_time": "12:30 PM - 02:00 PM", "duration_hours": 1.5, "est_cost_inr": 300, "note": "Authentic Kongu/Kerala border meal and pebble river stream."}
+  ],
+  "DEST-KODAI": [
+    {"name": "Coaker's Walk Sunrise Stroll", "category": "Photography", "best_time": "07:30 AM - 09:00 AM", "duration_hours": 1.5, "est_cost_inr": 40, "note": "Man-made cliffside pathway above valley clouds."},
+    {"name": "Bryant Park Botanical Walk", "category": "Nature", "best_time": "09:30 AM - 11:30 AM", "duration_hours": 2.0, "est_cost_inr": 60, "note": "Vibrant glasshouse and seasonal flower beds."},
+    {"name": "Pillar Rocks & Guna Caves", "category": "Sightseeing", "best_time": "12:00 PM - 02:30 PM", "duration_hours": 2.5, "est_cost_inr": 50, "note": "400-ft granite pillars and twisted shola tree roots."},
+    {"name": "Pine Forest & Moir Point", "category": "Photography", "best_time": "03:00 PM - 05:00 PM", "duration_hours": 2.0, "est_cost_inr": 40, "note": "Iconic golden-hour light filtering through tall pines."},
+    {"name": "Kodai Lake Cycling & Cloud Street Cafe", "category": "Food", "best_time": "05:30 PM - 07:30 PM", "duration_hours": 2.0, "est_cost_inr": 350, "note": "Star-shaped lake cycle loop followed by hot chocolate and Tibetan momos."}
+  ],
+  "DEST-MUNNAR": [
+    {"name": "Eravikulam National Park", "category": "Nature", "best_time": "07:30 AM - 10:30 AM", "duration_hours": 3.0, "est_cost_inr": 250, "note": "Home to the endangered Nilgiri Tahr and sweeping shola grasslands."},
+    {"name": "Kolukkumalai Sunrise Jeep & Ridge Trek", "category": "Adventure", "best_time": "05:00 AM - 09:00 AM", "duration_hours": 4.0, "est_cost_inr": 900, "note": "World's highest organic tea plantation above the cloud line."},
+    {"name": "Mattupetty Dam & Echo Point", "category": "Sightseeing", "best_time": "11:30 AM - 02:00 PM", "duration_hours": 2.5, "est_cost_inr": 150, "note": "Scenic mountain reservoir and boating spot."},
+    {"name": "Top Station Viewpoint", "category": "Photography", "best_time": "03:30 PM - 05:30 PM", "duration_hours": 2.0, "est_cost_inr": 50, "note": "Panoramic border vista overlooking Theni valley."},
+    {"name": "Saravana Bhavan / Rapsy Kerala Kitchen", "category": "Food", "best_time": "01:00 PM - 02:30 PM", "duration_hours": 1.5, "est_cost_inr": 400, "note": "Appam, Malabar stew, and freshly brewed cardamom tea."}
+  ],
+  "DEST-CHIKMAGALUR": [
+    {"name": "Mullayanagiri Peak Sunrise Trek", "category": "Trekking", "best_time": "06:00 AM - 09:30 AM", "duration_hours": 3.5, "est_cost_inr": 100, "note": "Karnataka's highest peak at 1,930m with dramatic ridge stairs."},
+    {"name": "Baba Budangiri & Jhari Waterfalls", "category": "Adventure", "best_time": "10:30 AM - 02:30 PM", "duration_hours": 4.0, "est_cost_inr": 600, "note": "Shared jeep trail down to cascading forest falls."},
+    {"name": "Estate Coffee Walk & Tasting", "category": "Food", "best_time": "04:00 PM - 06:00 PM", "duration_hours": 2.0, "est_cost_inr": 350, "note": "Guided Arabica/Robusta bean-to-cup estate tour."},
+    {"name": "Hirekolale Lake Sunset", "category": "Photography", "best_time": "05:30 PM - 06:45 PM", "duration_hours": 1.5, "est_cost_inr": 0, "note": "Mirror-calm lake framed by the Mullayanagiri range."},
+    {"name": "Kemmangundi Z-Point Ridge Trek", "category": "Trekking", "best_time": "07:00 AM - 12:00 PM", "duration_hours": 5.0, "est_cost_inr": 250, "note": "Rewarding shola grassland hike to Shanti Falls and Z-Point."}
+  ],
+  "DEST-PONDY": [
+    {"name": "Promenade Rock Beach Sunrise", "category": "Beaches", "best_time": "06:00 AM - 08:00 AM", "duration_hours": 2.0, "est_cost_inr": 0, "note": "Car-free coastal boulevard ideal for morning walks."},
+    {"name": "White Town French Quarter Heritage Walk", "category": "Photography", "best_time": "08:30 AM - 11:00 AM", "duration_hours": 2.5, "est_cost_inr": 100, "note": "Mustard-yellow colonial villas, bougainvillea streets, and cafes."},
+    {"name": "Baker Street & Coromandel Cafe Food Trail", "category": "Food", "best_time": "12:00 PM - 02:00 PM", "duration_hours": 2.0, "est_cost_inr": 650, "note": "Croissants, Tamil-French fusion plates, and wood-fired specialties."},
+    {"name": "Paradise Beach Boat Ferry", "category": "Beaches", "best_time": "03:00 PM - 06:00 PM", "duration_hours": 3.0, "est_cost_inr": 350, "note": "Backwater boat ride to an isolated golden sandbar."},
+    {"name": "Auroville & Serenity Beach Cafes", "category": "Sightseeing", "best_time": "09:30 AM - 01:30 PM", "duration_hours": 4.0, "est_cost_inr": 200, "note": "Matrimandir viewing point, sustainable boutiques, and coastal brunch."},
+    {"name": "Mission Street & Goubert Market Shopping", "category": "Shopping", "best_time": "05:00 PM - 07:30 PM", "duration_hours": 2.5, "est_cost_inr": 500, "note": "Handmade paper, Auroville incense, ceramics, and cotton textiles."}
+  ],
+  "DEST-VARKALA": [
+    {"name": "Papanasam Beach & North Cliff Morning", "category": "Beaches", "best_time": "06:30 AM - 09:00 AM", "duration_hours": 2.5, "est_cost_inr": 0, "note": "Dramatic red laterite cliffs meeting Arabian Sea waves."},
+    {"name": "Darjeeling Cafe & Cliffside Seafood Lunch", "category": "Food", "best_time": "12:30 PM - 02:30 PM", "duration_hours": 2.0, "est_cost_inr": 600, "note": "Fresh catch-of-the-day grill and coconut curries overlooking the sea."},
+    {"name": "Kappil Beach & Backwater Kayaking", "category": "Adventure", "best_time": "03:30 PM - 06:00 PM", "duration_hours": 2.5, "est_cost_inr": 550, "note": "Serene mangrove kayaking where the backwaters meet the ocean."},
+    {"name": "Jatayu Earth's Center Cable Car", "category": "Sightseeing", "best_time": "09:30 AM - 01:00 PM", "duration_hours": 3.5, "est_cost_inr": 550, "note": "World's largest bird sculpture atop Chadayamangalam hill."}
+  ],
+  "DEST-RISHIKESH": [
+    {"name": "Shivpuri to Nim Beach White-Water Rafting", "category": "Adventure", "best_time": "08:30 AM - 12:00 PM", "duration_hours": 3.5, "est_cost_inr": 1000, "note": "16km Grade II-III rapids along the Himalayan Ganga."},
+    {"name": "Neergarh Waterfall Forest Trek", "category": "Trekking", "best_time": "01:30 PM - 04:30 PM", "duration_hours": 3.0, "est_cost_inr": 100, "note": "Tiered emerald plunge pools accessible via scenic forest trail."},
+    {"name": "Kunjapuri Temple Sunrise Ridge Hike", "category": "Trekking", "best_time": "05:00 AM - 09:30 AM", "duration_hours": 4.5, "est_cost_inr": 450, "note": "360-degree views of snow-capped Garhwal Himalayan peaks."},
+    {"name": "Triveni Ghat Ganga Aarti & Cafe Trail", "category": "Food", "best_time": "05:30 PM - 08:30 PM", "duration_hours": 3.0, "est_cost_inr": 450, "note": "Evening river lamps followed by Little Buddha Cafe by Lakshman Jhula."}
+  ],
+  "DEST-MYSURU": [
+    {"name": "Mysore Palace Royal Tour", "category": "History", "best_time": "10:00 AM - 12:30 PM", "duration_hours": 2.5, "est_cost_inr": 150, "note": "Indo-Saracenic architecture, Durbar Hall, and royal artifacts."},
+    {"name": "Vinayaka Mylari & Guru Sweet Mart", "category": "Food", "best_time": "01:00 PM - 02:30 PM", "duration_hours": 1.5, "est_cost_inr": 300, "note": "Iconic butter Mylari masala dosa and hot Mysore Pak."},
+    {"name": "Devaraja Market Spice & Silk Walk", "category": "Shopping", "best_time": "03:30 PM - 05:30 PM", "duration_hours": 2.0, "est_cost_inr": 400, "note": "Vibrant flower stalls, sandalwood crafts, and silk."},
+    {"name": "Chamundi Hills Sunset Viewpoint", "category": "Sightseeing", "best_time": "05:30 PM - 07:30 PM", "duration_hours": 2.0, "est_cost_inr": 100, "note": "1,000-step heritage climb or drive overlooking lit cityscapes."}
+  ]
+}

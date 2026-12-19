@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 540" width="100%" height="100%" style="background:#0b1120; font-family:'Segoe UI',system-ui,-apple-system,sans-serif;">
+  <defs>
+    <linearGradient id="g-dest" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#38bdf8;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0284c7;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="g-act" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#6366f1;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#4338ca;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="g-bud" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f59e0b;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#d97706;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="g-itin" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#10b981;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#047857;stop-opacity:1" />
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <text x="500" y="42" text-anchor="middle" fill="#f8fafc" font-size="22" font-weight="700" letter-spacing="1">AI TRAVEL PLANNING MULTI-AGENT SYSTEM</text>
+  <text x="500" y="68" text-anchor="middle" fill="#94a3b8" font-size="13">Agentic AI &amp; Multi-Agent Systems — Week 4 Coordinated Architecture</text>
+
+  <rect x="40" y="102" width="920" height="70" rx="12" fill="#1e293b" stroke="#334155" stroke-width="2" filter="url(#shadow)"/>
+  <text x="500" y="130" text-anchor="middle" fill="#38bdf8" font-size="14" font-weight="700">USER PREFERENCES (FRONTEND HTML/JS UI &amp; CLI)</text>
+  <text x="500" y="154" text-anchor="middle" fill="#cbd5e1" font-size="12">Origin City (e.g., Coimbatore) • Preference (Hill Stations) • Budget (₹10,000) • Duration (3 Days) • Travelers • Interests</text>
+
+  <path d="M 500 172 L 500 202" stroke="#38bdf8" stroke-width="3" fill="none"/>
+  <polygon points="500,202 495,192 505,192" fill="#38bdf8"/>
+
+  <!-- Agent 1: Destination -->
+  <rect x="40" y="210" width="210" height="160" rx="12" fill="url(#g-dest)" filter="url(#shadow)"/>
+  <text x="145" y="242" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="700">📍 Destination Agent</text>
+  <text x="145" y="266" text-anchor="middle" fill="#e0f2fe" font-size="11" font-weight="600">Route &amp; Geography Match</text>
+  <text x="145" y="292" text-anchor="middle" fill="#bae6fd" font-size="11">• Preference &amp; Budget Fit</text>
+  <text x="145" y="312" text-anchor="middle" fill="#bae6fd" font-size="11">• Distance &amp; Transit Time</text>
+  <text x="145" y="332" text-anchor="middle" fill="#bae6fd" font-size="11">• Weather &amp; Alternatives</text>
+
+  <path d="M 250 290 L 275 290" stroke="#6366f1" stroke-width="3" fill="none"/>
+  <polygon points="275,290 265,285 265,295" fill="#6366f1"/>
+
+  <!-- Agent 2: Activity -->
+  <rect x="280" y="210" width="210" height="160" rx="12" fill="url(#g-act)" filter="url(#shadow)"/>
+  <text x="385" y="242" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="700">🎯 Activity Agent</text>
+  <text x="385" y="266" text-anchor="middle" fill="#e0e7ff" font-size="11" font-weight="600">Experience Curator</text>
+  <text x="385" y="292" text-anchor="middle" fill="#c7d2fe" font-size="11">• Interest Matching</text>
+  <text x="385" y="312" text-anchor="middle" fill="#c7d2fe" font-size="11">• Sightseeing &amp; Food Picks</text>
+  <text x="385" y="332" text-anchor="middle" fill="#c7d2fe" font-size="11">• Pacing &amp; Ticket Estimates</text>
+
+  <path d="M 490 290 L 515 290" stroke="#f59e0b" stroke-width="3" fill="none"/>
+  <polygon points="515,290 505,285 505,295" fill="#f59e0b"/>
+
+  <!-- Agent 3: Budget -->
+  <rect x="520" y="210" width="210" height="160" rx="12" fill="url(#g-bud)" filter="url(#shadow)"/>
+  <text x="625" y="242" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="700">💰 Budget Agent</text>
+  <text x="625" y="266" text-anchor="middle" fill="#fef3c7" font-size="11" font-weight="600">Cost Estimator &amp; Optimizer</text>
+  <text x="625" y="292" text-anchor="middle" fill="#fde68a" font-size="11">• Transit, Stay, Food, Tickets</text>
+  <text x="625" y="312" text-anchor="middle" fill="#fde68a" font-size="11">• Verified vs. Estimate Tags</text>
+  <text x="625" y="332" text-anchor="middle" fill="#fde68a" font-size="11">• Savings &amp; Buffer Advice</text>
+
+  <path d="M 730 290 L 755 290" stroke="#10b981" stroke-width="3" fill="none"/>
+  <polygon points="755,290 745,285 745,295" fill="#10b981"/>
+
+  <!-- Agent 4: Itinerary -->
+  <rect x="760" y="210" width="200" height="160" rx="12" fill="url(#g-itin)" filter="url(#shadow)"/>
+  <text x="860" y="242" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="700">🗓️ Itinerary Agent</text>
+  <text x="860" y="266" text-anchor="middle" fill="#ecfdf5" font-size="11" font-weight="600">Schedule Architect</text>
+  <text x="860" y="292" text-anchor="middle" fill="#a7f3d0" font-size="11">• Day-by-Day Time Blocks</text>
+  <text x="860" y="312" text-anchor="middle" fill="#a7f3d0" font-size="11">• Transit &amp; Buffer Awareness</text>
+  <text x="860" y="332" text-anchor="middle" fill="#a7f3d0" font-size="11">• Safety &amp; Weather Notes</text>
+
+  <path d="M 860 370 L 860 408 L 500 408 L 500 428" stroke="#38bdf8" stroke-width="3" fill="none"/>
+  <polygon points="500,428 495,418 505,418" fill="#38bdf8"/>
+
+  <rect x="110" y="432" width="780" height="76" rx="12" fill="#1e293b" stroke="#38bdf8" stroke-width="2" filter="url(#shadow)"/>
+  <text x="500" y="462" text-anchor="middle" fill="#38bdf8" font-size="14" font-weight="700">PERSONALIZED TRAVEL PLAN &amp; EDITABLE WORKSPACE</text>
+  <text x="500" y="486" text-anchor="middle" fill="#cbd5e1" font-size="12">Interactive Edit &amp; Regenerate • SQLite History • Downloadable Markdown / JSON / Print</text>
+</svg>

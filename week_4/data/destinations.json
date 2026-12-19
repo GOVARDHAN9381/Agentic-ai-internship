@@ -1,0 +1,276 @@
+[
+  {
+    "id": "DEST-OOTY",
+    "name": "Ooty & Coonoor (Nilgiris)",
+    "state": "Tamil Nadu",
+    "categories": ["Hill Stations", "Nature", "Sightseeing", "Photography"],
+    "best_season": "October to June",
+    "avg_temp_c": "14°C - 23°C",
+    "weather_summary": "Cool misty mornings with clear afternoon viewpoints",
+    "distance_from": {
+      "Coimbatore": {
+        "km": 86,
+        "hours": 3.0,
+        "transport_options": [
+          {"mode": "TNSTC Bus", "roundtrip_inr": 360, "duration": "3h 15m"},
+          {"mode": "Nilgiri Mountain Railway (via Mettupalayam)", "roundtrip_inr": 520, "duration": "4h 30m"},
+          {"mode": "Shared Cab / Outstation Taxi", "roundtrip_inr": 3600, "duration": "2h 45m"}
+        ]
+      },
+      "Bangalore": {
+        "km": 270,
+        "hours": 6.5,
+        "transport_options": [
+          {"mode": "KSRTC Overnight Bus", "roundtrip_inr": 1400, "duration": "7h 00m"},
+          {"mode": "Private Car / Cab", "roundtrip_inr": 7200, "duration": "6h 15m"}
+        ]
+      }
+    },
+    "estimated_daily_cost_inr": {
+      "budget_stay": 1100,
+      "mid_stay": 2400,
+      "food_per_day": 550,
+      "local_transport_per_day": 500
+    },
+    "highlights": ["Botanical Garden", "Doddabetta Peak", "Ooty Lake", "Sim's Park Coonoor", "Tea Factory & Museum"],
+    "safety_advisory": "Verify Nilgiri Mountain Railway schedules and e-pass requirements during peak summer weekends."
+  },
+  {
+    "id": "DEST-VALPARAI",
+    "name": "Valparai & Pollachi",
+    "state": "Tamil Nadu",
+    "categories": ["Hill Stations", "Nature", "Photography", "Adventure"],
+    "best_season": "September to May",
+    "avg_temp_c": "16°C - 25°C",
+    "weather_summary": "Lush rainforest canopy with occasional light mist",
+    "distance_from": {
+      "Coimbatore": {
+        "km": 105,
+        "hours": 3.5,
+        "transport_options": [
+          {"mode": "TNSTC Express Bus (via Pollachi)", "roundtrip_inr": 320, "duration": "3h 45m"},
+          {"mode": "Cab / Rental Scooter from Pollachi", "roundtrip_inr": 2800, "duration": "3h 15m"}
+        ]
+      }
+    },
+    "estimated_daily_cost_inr": {
+      "budget_stay": 950,
+      "mid_stay": 2100,
+      "food_per_day": 450,
+      "local_transport_per_day": 450
+    },
+    "highlights": ["40 Hairpin Bends Viewpoint", "Aliyar Dam", "Nallamudi Poonjolai", "Sholayar Dam", "Chinnakallar Falls"],
+    "safety_advisory": "Watch for wildlife crossings near Anamalai Tiger Reserve; avoid driving ghat roads after dusk."
+  },
+  {
+    "id": "DEST-KODAI",
+    "name": "Kodaikanal",
+    "state": "Tamil Nadu",
+    "categories": ["Hill Stations", "Nature", "Sightseeing", "Photography"],
+    "best_season": "October to June",
+    "avg_temp_c": "13°C - 22°C",
+    "weather_summary": "Crisp mountain air, pine forests, and valley fog",
+    "distance_from": {
+      "Coimbatore": {
+        "km": 175,
+        "hours": 4.5,
+        "transport_options": [
+          {"mode": "SETC / Private Bus (via Palani)", "roundtrip_inr": 650, "duration": "5h 00m"},
+          {"mode": "Train to Kodai Road + Shuttle Bus", "roundtrip_inr": 750, "duration": "5h 30m"}
+        ]
+      }
+    },
+    "estimated_daily_cost_inr": {
+      "budget_stay": 1200,
+      "mid_stay": 2600,
+      "food_per_day": 600,
+      "local_transport_per_day": 550
+    },
+    "highlights": ["Coaker's Walk", "Bryant Park", "Pillar Rocks", "Pine Forest", "Kodai Lake Cycling"],
+    "safety_advisory": "Check local fog visibility before visiting Pillar Rocks or Dolphin's Nose."
+  },
+  {
+    "id": "DEST-MUNNAR",
+    "name": "Munnar",
+    "state": "Kerala",
+    "categories": ["Hill Stations", "Nature", "Adventure", "Trekking", "Photography"],
+    "best_season": "September to May",
+    "avg_temp_c": "15°C - 24°C",
+    "weather_summary": "Rolling tea-garden slopes with cool valley breezes",
+    "distance_from": {
+      "Coimbatore": {
+        "km": 160,
+        "hours": 4.5,
+        "transport_options": [
+          {"mode": "KSRTC / TNSTC Bus (via Udumalpet-Marayoor)", "roundtrip_inr": 580, "duration": "5h 00m"},
+          {"mode": "Outstation Cab", "roundtrip_inr": 5400, "duration": "4h 30m"}
+        ]
+      }
+    },
+    "estimated_daily_cost_inr": {
+      "budget_stay": 1300,
+      "mid_stay": 2800,
+      "food_per_day": 650,
+      "local_transport_per_day": 600
+    },
+    "highlights": ["Eravikulam National Park", "Top Station", "Mattupetty Dam", "Kolukkumalai Sunrise Trek", "Tea Museum"],
+    "safety_advisory": "Eravikulam National Park closes during Nilgiri Tahr calving season (Feb-Mar); verify entry permits."
+  },
+  {
+    "id": "DEST-CHIKMAGALUR",
+    "name": "Chikmagalur & Mullayanagiri",
+    "state": "Karnataka",
+    "categories": ["Adventure", "Trekking", "Hill Stations", "Nature", "Photography"],
+    "best_season": "September to April",
+    "avg_temp_c": "16°C - 26°C",
+    "weather_summary": "Breezy coffee-estate hills ideal for ridge treks",
+    "distance_from": {
+      "Coimbatore": {
+        "km": 410,
+        "hours": 8.5,
+        "transport_options": [
+          {"mode": "Overnight Sleeper Bus (via Mysuru/Hassan)", "roundtrip_inr": 2200, "duration": "9h 00m"},
+          {"mode": "Train to Kadur + Local Bus", "roundtrip_inr": 1500, "duration": "9h 30m"}
+        ]
+      },
+      "Bangalore": {
+        "km": 245,
+        "hours": 5.0,
+        "transport_options": [
+          {"mode": "KSRTC Rajahamsa Bus", "roundtrip_inr": 1100, "duration": "5h 30m"}
+        ]
+      }
+    },
+    "estimated_daily_cost_inr": {
+      "budget_stay": 1400,
+      "mid_stay": 3000,
+      "food_per_day": 650,
+      "local_transport_per_day": 700
+    },
+    "highlights": ["Mullayanagiri Peak Trek", "Baba Budangiri", "Hebbe Falls Jeep Trail", "Coffee Plantation Walk", "Kudremukh Ridge"],
+    "safety_advisory": "Check Karnataka Forest Department online trek slot limits before heading to Kudremukh or Netravati."
+  },
+  {
+    "id": "DEST-PONDY",
+    "name": "Puducherry (Pondicherry)",
+    "state": "Puducherry",
+    "categories": ["Beaches", "Food", "History", "Sightseeing", "Photography", "Shopping"],
+    "best_season": "October to March",
+    "avg_temp_c": "24°C - 31°C",
+    "weather_summary": "Warm coastal sunshine with pleasant evening sea breeze",
+    "distance_from": {
+      "Coimbatore": {
+        "km": 380,
+        "hours": 7.5,
+        "transport_options": [
+          {"mode": "Overnight AC/Non-AC Bus", "roundtrip_inr": 1600, "duration": "8h 00m"},
+          {"mode": "Train to Villupuram + Shuttle", "roundtrip_inr": 1100, "duration": "8h 30m"}
+        ]
+      },
+      "Chennai": {
+        "km": 155,
+        "hours": 3.5,
+        "transport_options": [
+          {"mode": "ECR Express Bus", "roundtrip_inr": 500, "duration": "3h 30m"}
+        ]
+      }
+    },
+    "estimated_daily_cost_inr": {
+      "budget_stay": 1200,
+      "mid_stay": 2800,
+      "food_per_day": 750,
+      "local_transport_per_day": 450
+    },
+    "highlights": ["Promenade Rock Beach", "White Town French Quarter", "Auroville & Matrimandir", "Paradise Beach Boat Ride", "French Bakeries & Tamil Seafood"],
+    "safety_advisory": "Strong currents at Rock Beach prohibit swimming; visit Serenity or Paradise Beach for water access."
+  },
+  {
+    "id": "DEST-VARKALA",
+    "name": "Varkala Cliff & Kochi Coast",
+    "state": "Kerala",
+    "categories": ["Beaches", "Food", "Nature", "Photography"],
+    "best_season": "October to March",
+    "avg_temp_c": "24°C - 32°C",
+    "weather_summary": "Golden cliffside sunsets and tropical coastal breeze",
+    "distance_from": {
+      "Coimbatore": {
+        "km": 360,
+        "hours": 7.0,
+        "transport_options": [
+          {"mode": "Direct Indian Railways Express Train (Coimbatore -> Varkala Sivagiri)", "roundtrip_inr": 950, "duration": "7h 15m"},
+          {"mode": "Overnight Interstate Bus", "roundtrip_inr": 1800, "duration": "8h 00m"}
+        ]
+      }
+    },
+    "estimated_daily_cost_inr": {
+      "budget_stay": 1300,
+      "mid_stay": 2900,
+      "food_per_day": 800,
+      "local_transport_per_day": 400
+    },
+    "highlights": ["Varkala North Cliff Walk", "Papanasam Beach", "Kappil Backwaters Kayaking", "Munroe Island", "Cliffside Kerala Seafood Cafes"],
+    "safety_advisory": "Check monsoon tide advisories and follow lifeguard flags along Papanasam Beach."
+  },
+  {
+    "id": "DEST-RISHIKESH",
+    "name": "Rishikesh & Mussoorie Trail",
+    "state": "Uttarakhand",
+    "categories": ["Adventure", "Trekking", "Nature", "Sightseeing"],
+    "best_season": "September to June",
+    "avg_temp_c": "15°C - 28°C",
+    "weather_summary": "Crisp Himalayan foothills weather with clear river skies",
+    "distance_from": {
+      "Delhi": {
+        "km": 240,
+        "hours": 5.5,
+        "transport_options": [
+          {"mode": "Volvo / UPSRTC Bus", "roundtrip_inr": 1400, "duration": "6h 00m"},
+          {"mode": "Shatabdi Train to Haridwar + Auto", "roundtrip_inr": 1700, "duration": "5h 15m"}
+        ]
+      },
+      "Coimbatore": {
+        "km": 2350,
+        "hours": 36.0,
+        "transport_options": [
+          {"mode": "Economy Flight (CJB -> DED) + Cab", "roundtrip_inr": 12500, "duration": "5h 30m"},
+          {"mode": "Express Train (CJB -> Haridwar)", "roundtrip_inr": 2600, "duration": "42h 00m"}
+        ]
+      }
+    },
+    "estimated_daily_cost_inr": {
+      "budget_stay": 1100,
+      "mid_stay": 2700,
+      "food_per_day": 650,
+      "local_transport_per_day": 550
+    },
+    "highlights": ["Ganga White-Water Rafting", "Neergarh Waterfall Trek", "Kunjapuri Sunrise Trek", "Triveni Ghat Aarti", "Beatles Ashram"],
+    "safety_advisory": "Verify river rafting permit openings (closed Jul-Aug during monsoon) and certified operators."
+  },
+  {
+    "id": "DEST-MYSURU",
+    "name": "Mysuru & Coorg Heritage Loop",
+    "state": "Karnataka",
+    "categories": ["History", "Sightseeing", "Food", "Shopping", "Nature"],
+    "best_season": "October to March",
+    "avg_temp_c": "18°C - 29°C",
+    "weather_summary": "Pleasant sunny afternoons and cool evenings",
+    "distance_from": {
+      "Coimbatore": {
+        "km": 205,
+        "hours": 4.8,
+        "transport_options": [
+          {"mode": "KSRTC / TNSTC Bus (via Sathyamangalam)", "roundtrip_inr": 680, "duration": "5h 00m"},
+          {"mode": "Train via Bangalore / Erode", "roundtrip_inr": 850, "duration": "6h 30m"}
+        ]
+      }
+    },
+    "estimated_daily_cost_inr": {
+      "budget_stay": 1000,
+      "mid_stay": 2300,
+      "food_per_day": 550,
+      "local_transport_per_day": 450
+    },
+    "highlights": ["Mysore Palace", "Chamundi Hills", "Devaraja Market Shopping", "Ranganathittu Bird Sanctuary", "Mylari Dosa & Mysore Pak Trail"],
+    "safety_advisory": "Check Mysore Palace Sunday illumination hours (7:00 PM - 7:45 PM) ahead of visit."
+  }
+]

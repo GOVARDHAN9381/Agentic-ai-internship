@@ -1,0 +1,302 @@
+[
+  {
+    "sample_id": "TC-01",
+    "scenario": "\u20b910,000, 3 days, nature and sightseeing (Coimbatore -> Hill stations)",
+    "destination": "Ooty & Coonoor (Nilgiris)",
+    "estimated_cost_inr": 7754,
+    "itinerary": [
+      {
+        "day": 1,
+        "date": "2026-12-26",
+        "theme": "Arrival & Orientation",
+        "weather_note": "14\u00b0C - 23\u00b0C \u2014 Cool misty mornings with clear afternoon viewpoints",
+        "slots": [
+          {
+            "time_block": "Morning (Departure & Transit)",
+            "title": "Depart Coimbatore -> Ooty & Coonoor (Nilgiris)",
+            "details": "Travel via TNSTC Bus (~86 km, est. 3h 15m). Check into Budget Homestay / Hostel.",
+            "est_cost_inr": 0
+          },
+          {
+            "time_block": "Afternoon (09:00 AM - 11:30 AM)",
+            "title": "Government Botanical Garden",
+            "details": "[Nature] 55-acre terraced gardens with rare flora and fossil tree.",
+            "est_cost_inr": 100
+          },
+          {
+            "time_block": "Evening (09:30 AM - 01:00 PM)",
+            "title": "Sim's Park & Dolphin's Nose (Coonoor)",
+            "details": "[Nature] Scenic tea-valley vistas and Catherine Falls distant view.",
+            "est_cost_inr": 150
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "date": "2026-12-27",
+        "theme": "Full Exploration \u2014 Botanical Garden, Doddabetta Peak",
+        "weather_note": "14\u00b0C - 23\u00b0C \u2014 Cool misty mornings with clear afternoon viewpoints",
+        "slots": [
+          {
+            "time_block": "Morning (08:00 AM - 10:00 AM)",
+            "title": "Doddabetta Peak Viewpoint",
+            "details": "[Photography] Highest point in the Nilgiris; best clear views early morning.",
+            "est_cost_inr": 50
+          },
+          {
+            "time_block": "Afternoon (02:00 PM - 03:30 PM)",
+            "title": "Nilgiri Mountain Toy Train Joyride",
+            "details": "[Sightseeing] UNESCO heritage rail ride between Ooty and Coonoor.",
+            "est_cost_inr": 250
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "date": "2026-12-28",
+        "theme": "Wrap-Up & Return Transit",
+        "weather_note": "14\u00b0C - 23\u00b0C \u2014 Cool misty mornings with clear afternoon viewpoints",
+        "slots": [
+          {
+            "time_block": "Morning (08:00 AM - 11:30 AM)",
+            "title": "Ooty Lake Boating & Walk",
+            "details": "[Sightseeing] Pedal/row boating surrounded by eucalyptus trees.",
+            "est_cost_inr": 350
+          },
+          {
+            "time_block": "Afternoon (12:30 PM - 02:30 PM)",
+            "title": "Souvenir Shopping & Farewell Local Lunch",
+            "details": "Pick up regional specialties in Ooty & Coonoor (Nilgiris) before checkout.",
+            "est_cost_inr": 350
+          },
+          {
+            "time_block": "Evening (Return Transit)",
+            "title": "Return Journey: Ooty & Coonoor (Nilgiris) -> Coimbatore",
+            "details": "Board TNSTC Bus (~3h 15m) back home.",
+            "est_cost_inr": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sample_id": "TC-02",
+    "scenario": "\u20b925,000, 5 days, adventure and trekking",
+    "destination": "Munnar",
+    "estimated_cost_inr": 22712,
+    "itinerary": [
+      {
+        "day": 1,
+        "date": "2026-12-26",
+        "theme": "Arrival & Orientation",
+        "weather_note": "15\u00b0C - 24\u00b0C \u2014 Rolling tea-garden slopes with cool valley breezes",
+        "slots": [
+          {
+            "time_block": "Morning (Departure & Transit)",
+            "title": "Depart Coimbatore -> Munnar",
+            "details": "Travel via KSRTC / TNSTC Bus (via Udumalpet-Marayoor) (~160 km, est. 5h 00m). Check into Mid-Range Hotel / Boutique Stay.",
+            "est_cost_inr": 0
+          },
+          {
+            "time_block": "Afternoon (07:30 AM - 10:30 AM)",
+            "title": "Eravikulam National Park",
+            "details": "[Nature] Home to the endangered Nilgiri Tahr and sweeping shola grasslands.",
+            "est_cost_inr": 250
+          },
+          {
+            "time_block": "Evening (05:30 PM - 07:30 PM)",
+            "title": "Munnar Local Market & Evening Food Walk (Day 1)",
+            "details": "[Sightseeing] Relaxed local neighborhood stroll, souvenir browsing, and regional snacks.",
+            "est_cost_inr": 250
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "date": "2026-12-27",
+        "theme": "Full Exploration \u2014 Eravikulam National Park, Top Station",
+        "weather_note": "15\u00b0C - 24\u00b0C \u2014 Rolling tea-garden slopes with cool valley breezes",
+        "slots": [
+          {
+            "time_block": "Morning (05:00 AM - 09:00 AM)",
+            "title": "Kolukkumalai Sunrise Jeep & Ridge Trek",
+            "details": "[Adventure] World's highest organic tea plantation above the cloud line.",
+            "est_cost_inr": 900
+          },
+          {
+            "time_block": "Afternoon (05:30 PM - 07:30 PM)",
+            "title": "Munnar Local Market & Evening Food Walk (Day 2)",
+            "details": "[Sightseeing] Relaxed local neighborhood stroll, souvenir browsing, and regional snacks.",
+            "est_cost_inr": 250
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "date": "2026-12-28",
+        "theme": "Full Exploration \u2014 Eravikulam National Park, Top Station",
+        "weather_note": "15\u00b0C - 24\u00b0C \u2014 Rolling tea-garden slopes with cool valley breezes",
+        "slots": [
+          {
+            "time_block": "Morning (11:30 AM - 02:00 PM)",
+            "title": "Mattupetty Dam & Echo Point",
+            "details": "[Sightseeing] Scenic mountain reservoir and boating spot.",
+            "est_cost_inr": 150
+          },
+          {
+            "time_block": "Afternoon (05:30 PM - 07:30 PM)",
+            "title": "Munnar Local Market & Evening Food Walk (Day 3)",
+            "details": "[Sightseeing] Relaxed local neighborhood stroll, souvenir browsing, and regional snacks.",
+            "est_cost_inr": 250
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "date": "2026-12-29",
+        "theme": "Full Exploration \u2014 Eravikulam National Park, Top Station",
+        "weather_note": "15\u00b0C - 24\u00b0C \u2014 Rolling tea-garden slopes with cool valley breezes",
+        "slots": [
+          {
+            "time_block": "Morning (03:30 PM - 05:30 PM)",
+            "title": "Top Station Viewpoint",
+            "details": "[Photography] Panoramic border vista overlooking Theni valley.",
+            "est_cost_inr": 50
+          },
+          {
+            "time_block": "Afternoon (05:30 PM - 07:30 PM)",
+            "title": "Munnar Local Market & Evening Food Walk (Day 4)",
+            "details": "[Sightseeing] Relaxed local neighborhood stroll, souvenir browsing, and regional snacks.",
+            "est_cost_inr": 250
+          }
+        ]
+      },
+      {
+        "day": 5,
+        "date": "2026-12-30",
+        "theme": "Wrap-Up & Return Transit",
+        "weather_note": "15\u00b0C - 24\u00b0C \u2014 Rolling tea-garden slopes with cool valley breezes",
+        "slots": [
+          {
+            "time_block": "Morning (08:00 AM - 11:30 AM)",
+            "title": "Saravana Bhavan / Rapsy Kerala Kitchen",
+            "details": "[Food] Appam, Malabar stew, and freshly brewed cardamom tea.",
+            "est_cost_inr": 400
+          },
+          {
+            "time_block": "Afternoon (12:30 PM - 02:30 PM)",
+            "title": "Souvenir Shopping & Farewell Local Lunch",
+            "details": "Pick up regional specialties in Munnar before checkout.",
+            "est_cost_inr": 350
+          },
+          {
+            "time_block": "Evening (Return Transit)",
+            "title": "Return Journey: Munnar -> Coimbatore",
+            "details": "Board KSRTC / TNSTC Bus (via Udumalpet-Marayoor) (~5h 00m) back home.",
+            "est_cost_inr": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sample_id": "TC-04",
+    "scenario": "\u20b915,000, 4 days, beaches and food",
+    "destination": "Puducherry (Pondicherry)",
+    "estimated_cost_inr": 13284,
+    "itinerary": [
+      {
+        "day": 1,
+        "date": "2026-12-26",
+        "theme": "Arrival & Orientation",
+        "weather_note": "24\u00b0C - 31\u00b0C \u2014 Warm coastal sunshine with pleasant evening sea breeze",
+        "slots": [
+          {
+            "time_block": "Morning (Departure & Transit)",
+            "title": "Depart Coimbatore -> Puducherry (Pondicherry)",
+            "details": "Travel via Overnight AC/Non-AC Bus (~380 km, est. 8h 00m). Check into Budget Homestay / Hostel.",
+            "est_cost_inr": 0
+          },
+          {
+            "time_block": "Afternoon (06:00 AM - 08:00 AM)",
+            "title": "Promenade Rock Beach Sunrise",
+            "details": "[Beaches] Car-free coastal boulevard ideal for morning walks.",
+            "est_cost_inr": 0
+          },
+          {
+            "time_block": "Evening (09:30 AM - 01:30 PM)",
+            "title": "Auroville & Serenity Beach Cafes",
+            "details": "[Sightseeing] Matrimandir viewing point, sustainable boutiques, and coastal brunch.",
+            "est_cost_inr": 200
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "date": "2026-12-27",
+        "theme": "Full Exploration \u2014 Promenade Rock Beach, White Town French Quarter",
+        "weather_note": "24\u00b0C - 31\u00b0C \u2014 Warm coastal sunshine with pleasant evening sea breeze",
+        "slots": [
+          {
+            "time_block": "Morning (08:30 AM - 11:00 AM)",
+            "title": "White Town French Quarter Heritage Walk",
+            "details": "[Photography] Mustard-yellow colonial villas, bougainvillea streets, and cafes.",
+            "est_cost_inr": 100
+          },
+          {
+            "time_block": "Afternoon (05:00 PM - 07:30 PM)",
+            "title": "Mission Street & Goubert Market Shopping",
+            "details": "[Shopping] Handmade paper, Auroville incense, ceramics, and cotton textiles.",
+            "est_cost_inr": 500
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "date": "2026-12-28",
+        "theme": "Full Exploration \u2014 Promenade Rock Beach, White Town French Quarter",
+        "weather_note": "24\u00b0C - 31\u00b0C \u2014 Warm coastal sunshine with pleasant evening sea breeze",
+        "slots": [
+          {
+            "time_block": "Morning (12:00 PM - 02:00 PM)",
+            "title": "Baker Street & Coromandel Cafe Food Trail",
+            "details": "[Food] Croissants, Tamil-French fusion plates, and wood-fired specialties.",
+            "est_cost_inr": 650
+          },
+          {
+            "time_block": "Afternoon (05:30 PM - 07:30 PM)",
+            "title": "Puducherry (Pondicherry) Local Market & Evening Food Walk (Day 1)",
+            "details": "[Food] Relaxed local neighborhood stroll, souvenir browsing, and regional snacks.",
+            "est_cost_inr": 250
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "date": "2026-12-29",
+        "theme": "Wrap-Up & Return Transit",
+        "weather_note": "24\u00b0C - 31\u00b0C \u2014 Warm coastal sunshine with pleasant evening sea breeze",
+        "slots": [
+          {
+            "time_block": "Morning (08:00 AM - 11:30 AM)",
+            "title": "Paradise Beach Boat Ferry",
+            "details": "[Beaches] Backwater boat ride to an isolated golden sandbar.",
+            "est_cost_inr": 350
+          },
+          {
+            "time_block": "Afternoon (12:30 PM - 02:30 PM)",
+            "title": "Souvenir Shopping & Farewell Local Lunch",
+            "details": "Pick up regional specialties in Puducherry (Pondicherry) before checkout.",
+            "est_cost_inr": 350
+          },
+          {
+            "time_block": "Evening (Return Transit)",
+            "title": "Return Journey: Puducherry (Pondicherry) -> Coimbatore",
+            "details": "Board Overnight AC/Non-AC Bus (~8h 00m) back home.",
+            "est_cost_inr": 0
+          }
+        ]
+      }
+    ]
+  }
+]
